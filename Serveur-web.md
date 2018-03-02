@@ -1,7 +1,11 @@
 Tentative de mise en place avec nginx.
 
 Création sur ma session "nicolas" sur mon vps d'un Docker file contenant:
-<p><code>FROM nginx:latest
+(DocWeb est un dossier que j'ai créé dans "/home/nicolas"
+<p><code>
+ FROM nginx:latest
+
+ WORKDIR /DocWeb
 
  COPY index.html /usr/share/nginx/html
  COPY linux.png /usr/share/nginx/html
