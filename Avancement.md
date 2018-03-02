@@ -1,0 +1,3 @@
+- Créer repository Github  OK
+- Créer Wiki OK
+- maintenir wiki à jour
