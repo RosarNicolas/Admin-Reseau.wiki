@@ -14,9 +14,7 @@ Création sur ma session "nicolas" sur mon vps d'un Docker file contenant:
 
  CMD ["nginx", "-g", "daemon off;"]<c/ode></p>
 
-(Phase suivante non réussie)
 
 Création d'une image à partir du Dockerfile créé précédemment : 
-<p><code>docker image build --tag $DOCKERID/linux_tweet_app:1.0 .</code></p>
---tag ==> donner un nom à l'image
-le "." à la fin spécifie à docker de créer dans la directory courante.
+<p><code>sudo docker build /home/nicolas/DocWeb -t web1 .</code></p>
+"web1" = nom choisit.
