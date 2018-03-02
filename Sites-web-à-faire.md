@@ -1,12 +1,12 @@
 Site web **statique** : 
 Adresse : "www.wt3.woodytoys.be"
 - Présentation de l’entreprise et de ses produits, à destination des clients potentiels.
-
+<br>
 Site **dynamique** d'e-commerce B2B : 
 Adresse : "b2b.wt3.woodytoys.be"
 - Permet aux revendeurs de passer leurs commandes.
 - Mettre en place ne base de données.
-
+<br>
 Site ERP (enterprise ressource planning): 
 !!! Uniquement accessible en interne !!!
 Adresse : "intranet.wt3.woodytoys.be"
