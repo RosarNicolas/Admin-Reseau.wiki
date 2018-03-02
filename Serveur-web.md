@@ -18,3 +18,7 @@ Création sur ma session "nicolas" sur mon vps d'un Docker file contenant:
 Création d'une image à partir du Dockerfile créé précédemment : 
 <p><code>sudo docker build /home/nicolas/DocWeb -t web1 .</code></p>
 "web1" = nom choisit.
+
+
+Création conteneur nginx:
+<p><code>sudo docker container run -d -p 80:80 --name test nginx</code></p>
