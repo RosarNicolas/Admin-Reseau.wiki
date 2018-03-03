@@ -1,7 +1,7 @@
 Tentative de mise en place avec nginx.
 
 Création sur ma session "nicolas" sur mon vps d'un Docker file contenant:
-(DocWeb est un dossier que j'ai créé dans "/home/nicolas"
+(DocWeb est un dossier que j'ai créé dans "/home/nicolas")
 <p><code>
  FROM nginx:latest
 
@@ -22,3 +22,7 @@ Création d'une image à partir du Dockerfile créé précédemment :
 
 Création conteneur nginx:
 <p><code>sudo docker container run -d -p 80:80 --name test nginx</code></p>
+Nginx accessible via l'ip du vps:
+<code>54.37.65.113</code>
+
+
