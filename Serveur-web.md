@@ -25,4 +25,4 @@ Création conteneur nginx:
 Nginx accessible via l'ip du vps:
 <code>54.37.65.113</code>
 
-
+Les pages web du site se trouvent dans "/usr/share/nginx/html"
