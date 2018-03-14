@@ -5,4 +5,5 @@ Création d'un conteneur pour chaque site web.
 Nous avons choisi de conserver le même Docker file pour créer chaque serveur apache de même structure pour chaque ( on a ajouter un ligne pour créer la directory "site" pour que le site par défaut s'y trouve.
 
 En plus de cela, nous avons créé un volume partagé entre notre vps et le conteneur lorsque celui-ci est créé.
-Les documents se trouvant dans le fichier partagé
+Les documents se trouvant dans le fichier partagé se retrouve donc dans le conteneur.
+Pour mettre les dossiers dans ce volume, nous devons effectuer un pull depuis notre github et copier les éléments dans le volume. (Il est possible de faire en sorte que les fichiers soient directement envoyé depuis le github partagé sur le vps mais n'a pas encore été réalisé (sera fait si nous en avons le temps)).
