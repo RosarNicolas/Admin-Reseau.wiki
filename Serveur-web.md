@@ -1,2 +1,8 @@
+Comment l'avons-nous créé et pourquoi ? : 
+***
+
 Création d'un conteneur pour chaque site web.
-Pour conserver le même Docker file pour créer serveur apache de même structure pour chaque ( on a ajouter un ligne pour créer la directory "site" pour que le site par défaut s'y trouve.
+Nous avons choisi de conserver le même Docker file pour créer chaque serveur apache de même structure pour chaque ( on a ajouter un ligne pour créer la directory "site" pour que le site par défaut s'y trouve.
+
+En plus de cela, nous avons créé un volume partagé entre notre vps et le conteneur lorsque celui-ci est créé.
+Les documents se trouvant dans le fichier partagé
