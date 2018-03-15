@@ -5,7 +5,7 @@
 - ROSAR Nicolas
 - VANKEERBERGHEN Jordan
 
-## # Avancement : 
+## Avancement : 
 - Créer repository Github  **OK**
 - lier celui-ci au vps **OK**
 - Docker Hub sur le campus 
