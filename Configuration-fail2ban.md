@@ -1,8 +1,8 @@
 Nous avons mis en place le service fail2ban sur nos vps pour bannir les les ip qui tentent de se connecter de force.
 
 ### D’abord
-`sudo apt-get install fail2ban -y`
-`cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local`
+`sudo apt-get install fail2ban -y`<br>
+`cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local`<br>
 
 ### Ensuite
 // créer le fichier « /etc/fail2ban/filter.d/f2b-loop.conf<br>
