@@ -1,4 +1,4 @@
-Nous avons mis en place le service fail2ban sur nos vps pour bannir les les ip qui tentent de se connecter de force.
+**Nous avons mis en place le service fail2ban sur nos vps pour bannir les les ip qui tentent de se connecter de force.**
 
 ### D’abord
 `sudo apt-get install fail2ban -y`<br>
