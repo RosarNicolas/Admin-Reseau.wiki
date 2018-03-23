@@ -24,7 +24,7 @@
 	`exit`
 
 ### Vérifier le mot de passe :
-	`docker exec -it mysql101 mysql -uroot -p`
+	`docker exec -it mysql101 mysql -uroot -p`<br>
 	-> `new_password à entrer`
 
 
@@ -53,40 +53,40 @@ mysqldump docker_project > docker_project_backup.sql
 
 ## CREER LES TABLES
 
-`mysql> create table user(`
-    `-> NOM varchar(20) not null,`
-    `-> PRENOM varchar(10) not null,`
-    `-> CLASSE char(4) not null,`
-    `-> primary key (NOM,PRENOM,CLASSE));`
+`mysql> create table user(`<br>
+    `-> NOM varchar(20) not null,`<br>
+    `-> PRENOM varchar(10) not null,`<br>
+    `-> CLASSE char(4) not null,`<br>
+    `-> primary key (NOM,PRENOM,CLASSE));`<br>
 
-`mysql> create table products(`
-     `ID int not null auto_increment,`
-     `NOM varchar(40) not null,`
-     `DESCRIPTION varchar(100) not null,`
-     `PRIX float(8,2) not null,`
-     `QUANTITE int not null,`
-     `primary key (ID));`
+`mysql> create table products(`<br>
+     `ID int not null auto_increment,`<br>
+     `NOM varchar(40) not null,`<br>
+     `DESCRIPTION varchar(100) not null,`<br>
+     `PRIX float(8,2) not null,`<br>
+     `QUANTITE int not null,`<br>
+     `primary key (ID));`<br>
 
 ## INSERER LES DONNEES
 
-`insert into user values("PERSYN", "Loic", "2TL1");`
-`insert into user values("VANKEERBERGHEN", "Jordan", "2TL1");`
-`insert into user values("ROSAR", "Nicolas", "2TL1");`
+`insert into user values("PERSYN", "Loic", "2TL1");`<br>
+`insert into user values("VANKEERBERGHEN", "Jordan", "2TL1");`<br>
+`insert into user values("ROSAR", "Nicolas", "2TL1");`<br>
 
-`insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Baril Kapla 200 pieces bois", "Kapla est un jeu de construction en pin des Landes destine a des enfants de 3 ans et plus.", 39.99, 53);`
-`insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Jeu de Mikado en bois", "Grand traditionnel des jeux en bois, le Mikado.", 3.99, 33);`
-`insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Maisonnette Bois Summer Lodge", "Disponible uniquement chez Toys R Us.", 169.99, 15);`
+`insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Baril Kapla 200 pieces bois", "Kapla est un jeu de construction en pin des Landes destine a des enfants de 3 ans et plus.", 39.99, 53);`<br>
+`insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Jeu de Mikado en bois", "Grand traditionnel des jeux en bois, le Mikado.", 3.99, 33);`<br>
+`insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Maisonnette Bois Summer Lodge", "Disponible uniquement chez Toys R Us.", 169.99, 15);`<br>
 
 ## VERIFIER LES DONNEES
 
-`select * from user;`
-`select * from products;`
+`select * from user;`<br>
+`select * from products;`<br>
 
 ## SE CONNECTER A LA DB
 
-	`docker exec -it mysql101 mysql -uroot -p`
+	`docker exec -it mysql101 mysql -uroot -p`<br>
 
 ## Sélectionner la database à utiliser :
-	`use DB_NAME`
+	`use DB_NAME`<br>
 
 **S'amuser avec les requêtes ...** 😎 
