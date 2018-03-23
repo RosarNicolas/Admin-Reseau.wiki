@@ -9,8 +9,8 @@ Nous avons mis en place le service fail2ban sur nos vps pour bannir les les ip q
 [INCLUDES]
 Before = common.conf
 [DEFINITION]
-failregex = \]\s+Ban\s+<HOST> <br>
-ignoreregex = \[f2b-loop.*\]\s+Ban\s+<HOST>
+`failregex = \]\s+Ban\s+<HOST>`
+`ignoreregex = \[f2b-loop.*\]\s+Ban\s+<HOST>`
 
 ### Enfin
 `# changer /etc/fail2ban/jail.local selon ses choix`
