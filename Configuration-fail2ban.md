@@ -25,21 +25,21 @@
 `findtime = 86400`<br>
 `maxtry = 5`<br>
 <br>
-[f2b-loop2]<br>
-enabled = true<br>
-filter = f2b-loop<br>
-bantime = 86400 // 1 jour<br>
-findtime = 604800  // 1 semaine<br>
-logpath = /var/log/fail2ban.log<br>
-maxretry = 3<br>
+`[f2b-loop2]`<br>
+`enabled = true`<br>
+`filter = f2b-loop`<br>
+`bantime = 86400` // 1 jour<br>
+`findtime = 604800`  // 1 semaine<br>
+`logpath = /var/log/fail2ban.log`<br>
+`maxretry = 3`<br>
 <br>
-[f2b-loop3]<br>
-enabled = true<br>
-filter = f2b-loop<br>
-bantime = 604800 // 1 semaine<br>
-findtime = 2592000  // 1 mois<br>
-logpath = /var/log/fail2ban.log<br>
-maxretry = 3<br>
+`[f2b-loop3]`<br>
+`enabled = true`<br>
+`filter = f2b-loop`<br>
+`bantime = 604800` // 1 semaine<br>
+`findtime = 2592000`  // 1 mois<br>
+`logpath = /var/log/fail2ban.log`<br>
+`maxretry = 3`<br>
 <br>
 
 `# par défaut ==> que ssh est protéger avec fail2ban`<br>
