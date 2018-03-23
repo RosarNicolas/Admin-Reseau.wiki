@@ -1,8 +1,8 @@
 ### Implication:
-Jordan => DNS
-Nicolas => Sites web
-Loïc => mysql
-Nicolas, Loïc => wiki, fail2ban
+Jordan => DNS <br>
+Nicolas => Sites web<br>
+Loïc => mysql<br>
+Nicolas, Loïc => wiki, fail2ban<br>
 
 
 ### Présence: 
