@@ -15,35 +15,35 @@
 ### Enfin
 `# changer /etc/fail2ban/jail.local selon ses choix`
 
-[DEFAULT]
-`ignoreip = 127.0.0.1 54.37.65.113`
-`# nombre négatif pour ban pr toujours`
-`# 10800 = 3 heures`
-`bantime = 10800 ;`
-`# findtime ==> ban un hote si il a dépassé les maxentry durant ce findtime`
-`# 86400 = 1 jour`
-`findtime = 86400`
-`maxtry = 5`
+`[DEFAULT]`<br>
+`ignoreip = 127.0.0.1 54.37.65.113`<br>
+`# nombre négatif pour ban pr toujours`<br>
+`# 10800 = 3 heures`<br>
+`bantime = 10800`<br>
+`# findtime ==> ban un hote si il a dépassé les maxentry durant ce findtime`<br>
+`# 86400 = 1 jour`<br>
+`findtime = 86400`<br>
+`maxtry = 5`<br>
+<br>
+[f2b-loop2]<br>
+enabled = true<br>
+filter = f2b-loop<br>
+bantime = 86400 // 1 jour<br>
+findtime = 604800  // 1 semaine<br>
+logpath = /var/log/fail2ban.log<br>
+maxretry = 3<br>
+<br>
+[f2b-loop3]<br>
+enabled = true<br>
+filter = f2b-loop<br>
+bantime = 604800 // 1 semaine<br>
+findtime = 2592000  // 1 mois<br>
+logpath = /var/log/fail2ban.log<br>
+maxretry = 3<br>
+<br>
 
-[f2b-loop2]
-enabled = true
-filter = f2b-loop
-bantime = 86400 // 1 jour
-findtime = 604800  // 1 semaine
-logpath = /var/log/fail2ban.log
-maxretry = 3
-
-[f2b-loop3]
-enabled = true
-filter = f2b-loop
-bantime = 604800 // 1 semaine
-findtime = 2592000  // 1 mois
-logpath = /var/log/fail2ban.log
-maxretry = 3
-
-
-`# par défaut ==> que ssh est protéger avec fail2ban`
-`# ajout en changeant en "true" pour protéger d'autres services`
-
-`sudo /etc/init.d/fail2ban restart`
-`sudo /etc/init.d/fail2ban status`
+`# par défaut ==> que ssh est protéger avec fail2ban`<br>
+`# ajout en changeant en "true" pour protéger d'autres services`<br>
+<br>
+`sudo /etc/init.d/fail2ban restart`<br>
+`sudo /etc/init.d/fail2ban status`<br>
