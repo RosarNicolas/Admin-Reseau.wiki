@@ -6,9 +6,9 @@ Nous avons mis en place le service fail2ban sur nos vps pour bannir les les ip q
 
 ### Ensuite
 // créer le fichier « /etc/fail2ban/filter.d/f2b-loop.conf<br>
-[INCLUDES]<br>
-Before = common.conf<br>
-[DEFINITION] <br>
+`[INCLUDES]`<br>
+`Before = common.conf`<br>
+`[DEFINITION]` <br>
 `failregex = \]\s+Ban\s+<HOST>`<br>
 `ignoreregex = \[f2b-loop.*\]\s+Ban\s+<HOST>`
 
