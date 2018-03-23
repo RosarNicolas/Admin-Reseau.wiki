@@ -1,7 +1,12 @@
-Implication:
+### Implication:
+Jordan => DNS
+Nicolas => Sites web
+Loïc => mysql
+Nicolas, Loïc => wiki, fail2ban
 
-Présence: 
 
-Respect échéances:
+### Présence: 
 
-Efficacité réunions:
+### Respect échéances:
+
+### Efficacité réunions:
