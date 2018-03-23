@@ -5,11 +5,11 @@ Nous avons mis en place le service fail2ban sur nos vps pour bannir les les ip q
 `cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local`
 
 ### Ensuite
-// créer le fichier « /etc/fail2ban/filter.d/f2b-loop.conf
-[INCLUDES]
-Before = common.conf
-[DEFINITION]
-`failregex = \]\s+Ban\s+<HOST>`
+// créer le fichier « /etc/fail2ban/filter.d/f2b-loop.conf<br>
+[INCLUDES]<br>
+Before = common.conf<br>
+[DEFINITION] <br>
+`failregex = \]\s+Ban\s+<HOST>`<br>
 `ignoreregex = \[f2b-loop.*\]\s+Ban\s+<HOST>`
 
 ### Enfin
