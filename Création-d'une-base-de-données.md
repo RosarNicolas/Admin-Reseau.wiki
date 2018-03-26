@@ -48,7 +48,7 @@
 **retourne le nom de la db sélectionnée**
 
 ## BACKUP LA DB 
-⚠️ error à vérifier ⚠️ 
+⚠️ error à vérifier ⚠️ <br>
 mysqldump docker_project > docker_project_backup.sql
 
 ## CREER LES TABLES
