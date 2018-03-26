@@ -14,7 +14,7 @@
 
 ### Se logger dans le serveur "containerisé" : 
 `docker exec -it mysql101 mysql -uroot -p`<br>
-**....et entrer le password récupéré dans les logs (étape précédante)**
+**....et entrer le password récupéré dans les logs (étape précédente)**
 
 ### Modifier le mot de passe :
 `ALTER USER 'root'@'localhost' IDENTIFIED BY 'new_password';`
