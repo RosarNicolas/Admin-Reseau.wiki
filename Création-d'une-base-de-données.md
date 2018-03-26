@@ -9,7 +9,7 @@
 ### Vérifier que le container tourne bien :
 `docker ps` 👍 
 
-### Un mot de passe pour la databse à été créé aléatoirement, récupérer ce mdp :
+### Un mot de passe pour la db à été créé aléatoirement, récupérer ce mdp :
 `docker logs mysql101` 
 
 ### Se logger dans le serveur "containerisé" : 
