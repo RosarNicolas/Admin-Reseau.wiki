@@ -1,91 +1,92 @@
 ## Se connecter au serveur MySQL
 
 ### Récupérer l'image Docker MySQL :
-`docker pull mysql/mysql-server:latest`
+    docker pull mysql/mysql-server:latest
 
 ### Déployer le container : 
-`docker run --name=mysql101 -d -p 3306:3306 mysql/mysql-server:latest`
+    docker run --name=mysql101 -d -p 3306:3306 mysql/mysql-server:latest
 
 ### Vérifier que le container tourne bien :
-`docker ps` 👍 
+    docker ps 
 
 ### Un mot de passe pour la db à été créé aléatoirement, récupérer ce mdp :
-`docker logs mysql101` 
+    docker logs mysql101 
 
 ### Se logger dans le serveur "containerisé" : 
-`docker exec -it mysql101 mysql -uroot -p`<br>
+    docker exec -it mysql101 mysql -uroot -p
 **....et entrer le password récupéré dans les logs (étape précédente)**
 
 ### Modifier le mot de passe :
-`ALTER USER 'root'@'localhost' IDENTIFIED BY 'new_password';`<br>
+    ALTER USER 'root'@'localhost' IDENTIFIED BY 'new_password';
 ⚠️ Attention à ne pas oublie le point-virgule !! Nous sommes dans mySQL ⚠️ 
 
 ### Se déconnecter pour tester le nouveau mot de passe :
-`exit`
+    exit
 
 ### Vérifier le mot de passe :
-`docker exec -it mysql101 mysql -uroot -p`<br>
--> `new_password à entrer`
+    docker exec -it mysql101 mysql -uroot -p 
+    -> new_password 
+
 
 
 ## CREER LA DB 
 
 ### Créer la db (en évitant l'erreur si une db du même nom existe déjà) :
-`create database if not exists docker_project;`
+    create database if not exists docker_project;
 
 ### On peut voir la liste des db avec la commande :
-`show databases;`
+    show databases;
 
 ### Pour voir quelle database est en cours d'utilisation :
-`select database();`<br>
+    select database();
 **retourne NULL si aucune db n'est sélectionnée**
 
 ### Selectionner une db :
-`use DB_NAME;`
+    use DB_NAME;
 
 ### Vérifier qu'on est dans la bonne db :
-`select database();`<br>
+    select database();
 **retourne le nom de la db sélectionnée**
 
 ## BACKUP LA DB 
 ⚠️ error à vérifier ⚠️ <br>
-mysqldump docker_project > docker_project_backup.sql
+    mysqldump docker_project > docker_project_backup.sql
 
 ## CREER LES TABLES
 
-`mysql> create table user(`<br>
-    `-> NOM varchar(20) not null,`<br>
-    `-> PRENOM varchar(10) not null,`<br>
-    `-> CLASSE char(4) not null,`<br>
-    `-> primary key (NOM,PRENOM,CLASSE));`<br>
+    mysql> create table user(<br>
+        -> NOM varchar(20) not null,<br>
+        -> PRENOM varchar(10) not null,<br>
+        -> CLASSE char(4) not null,<br>
+        -> primary key (NOM,PRENOM,CLASSE));<br>
 
-`mysql> create table products(`<br>
-     `ID int not null auto_increment,`<br>
-     `NOM varchar(40) not null,`<br>
-     `DESCRIPTION varchar(100) not null,`<br>
-     `PRIX float(8,2) not null,`<br>
-     `QUANTITE int not null,`<br>
-     `primary key (ID));`<br>
+    mysql> create table products(
+        -> ID int not null auto_increment,
+        -> NOM varchar(40) not null
+        -> DESCRIPTION varchar(100) not null,
+        -> PRIX float(8,2) not null,
+        -> QUANTITE int not null,
+        -> primary key (ID));
 
 ## INSERER LES DONNEES
 
-`insert into user values("PERSYN", "Loic", "2TL1");`<br>
-`insert into user values("VANKEERBERGHEN", "Jordan", "2TL1");`<br>
-`insert into user values("ROSAR", "Nicolas", "2TL1");`<br>
+    insert into user values("PERSYN", "Loic", "2TL1");
+    insert into user values("VANKEERBERGHEN", "Jordan", "2TL1");
+    insert into user values("ROSAR", "Nicolas", "2TL1");
 
-`insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Baril Kapla 200 pieces bois", "Kapla est un jeu de construction en pin des Landes destine a des enfants de 3 ans et plus.", 39.99, 53);`<br>
-`insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Jeu de Mikado en bois", "Grand traditionnel des jeux en bois, le Mikado.", 3.99, 33);`<br>
-`insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Maisonnette Bois Summer Lodge", "Disponible uniquement chez Toys R Us.", 169.99, 15);`<br>
+    insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Baril Kapla 200 pieces bois", "Kapla est un jeu de construction en pin des Landes destine a des enfants de 3 ans et plus.", 39.99, 53);
+    insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Jeu de Mikado en bois", "Grand traditionnel des jeux en bois, le Mikado.", 3.99, 33);
+    insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Maisonnette Bois Summer Lodge", "Disponible uniquement chez Toys R Us.", 169.99, 15);
 
 ## VERIFIER LES DONNEES
-`select * from user;`<br>
-`select * from products;`
+     select * from user;
+     select * from products;
 
 ## SE CONNECTER A LA DB
 
-`docker exec -it mysql101 mysql -uroot -p`
+    docker exec -it mysql101 mysql -uroot -p
 
 ## Sélectionner la database à utiliser :
-`use DB_NAME`
+    use DB_NAME
 
 **S'amuser avec les requêtes ...** 😎 
