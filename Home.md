@@ -6,19 +6,24 @@
 - VANKEERBERGHEN Jordan
 
 ## Avancement : 
-- Créer repository Github  👍 
-- lier celui-ci au vps 👍
-- Docker Hub sur le campus 👍 
-- Créer Wiki 👍
+- Créer repository Github.................................................................👍 
+- lier celui-ci au vps............................................................................👍
+- Docker Hub sur le campus...........................................................👍 
+- Créer Wiki...........................................................................................👍
 - créer un conteneur pour un site web:
-  1. site vitrine 👍
-  2. site intranet 👍
-  3. site b2B 🚧
+  1. site vitrine..................................................................................👍
+  2. site intrane................................................................................👍
+  3. site b2B......................................................................................🚧
 
-- créer un conteneur mysql avec des données dedans 👍
-- mise en palce de fail2ban 🚫 🚧 
-- container DNS 🚫 🚧
-- schéma logique 👍
-- shcéma physique 👍
+- créer un conteneur mySQL avec des données dedans....👍
+- mise en palce de fail2ban............................................................🚫 🚧 
+- container DNS..................................................................................🚫 🚧
+- schéma logique................................................................................👍
+- shcéma physique.............................................................................👍
 
 - maintenir wiki à jour
+
+### Légende : 
+👍 Réalisé <br>
+🚫 Comméncé<br>
+🚧 Problème(s) rencontré(s)
