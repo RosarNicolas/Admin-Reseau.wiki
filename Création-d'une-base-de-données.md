@@ -78,15 +78,14 @@ mysqldump docker_project > docker_project_backup.sql
 `insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Maisonnette Bois Summer Lodge", "Disponible uniquement chez Toys R Us.", 169.99, 15);`<br>
 
 ## VERIFIER LES DONNEES
-
-        select * from user;
-        select * from products;
+select * from user;
+select * from products;
 
 ## SE CONNECTER A LA DB
 
-	docker exec -it mysql101 mysql -uroot -p
+docker exec -it mysql101 mysql -uroot -p
 
 ## Sélectionner la database à utiliser :
-	use DB_NAME
+use DB_NAME
 
 **S'amuser avec les requêtes ...** 😎 
