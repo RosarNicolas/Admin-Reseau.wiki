@@ -17,7 +17,7 @@
 **....et entrer le password récupéré dans les logs (étape précédente)**
 
 ### Modifier le mot de passe :
-`ALTER USER 'root'@'localhost' IDENTIFIED BY 'new_password';`
+`ALTER USER 'root'@'localhost' IDENTIFIED BY 'new_password';`<br>
 ⚠️ Attention à ne pas oublie le point-virgule !! Nous sommes dans mySQL ⚠️ 
 
 ### Se déconnecter pour tester le nouveau mot de passe :
