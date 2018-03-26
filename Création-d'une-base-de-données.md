@@ -84,7 +84,7 @@ mysqldump docker_project > docker_project_backup.sql
 
 ## SE CONNECTER A LA DB
 
-	docker exec -it mysql101 mysql -uroot -p
+	docker exec -it mysql101 mysql -uroot -p<br>
 
 ## Sélectionner la database à utiliser :
 	use DB_NAME
