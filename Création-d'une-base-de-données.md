@@ -78,7 +78,7 @@ mysqldump docker_project > docker_project_backup.sql
 `insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Maisonnette Bois Summer Lodge", "Disponible uniquement chez Toys R Us.", 169.99, 15);`<br>
 
 ## VERIFIER LES DONNEES
-`select * from user;`
+`select * from user;`<br>
 `select * from products;`
 
 ## SE CONNECTER A LA DB
