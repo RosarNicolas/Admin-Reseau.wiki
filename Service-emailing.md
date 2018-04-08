@@ -31,7 +31,7 @@ mydestination avec $myhostname (le premier)
 
 home_mailbox (le maildir)
 
-
+inet_protocols = all
 
 `sudo apt-get update` <br>
 `sudo apt-get install postfix` <br>
