@@ -8,6 +8,17 @@ ainsi que POSTFIX en tant que MTA
 <br>
 <h3>Manipulations : </h3> 
 
+
+sudo docker container run -d -p10025:25 --name mailContainer ubuntu /bin/bash
+
+
+
+
+
+
+
+
+
 `sudo apt-get update` <br>
 `sudo apt-get install postfix` <br>
 // configuration de postfix <br>
