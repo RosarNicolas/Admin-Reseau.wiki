@@ -8,7 +8,9 @@ ainsi que POSTFIX en tant que MTA
 <br>
 <h3>Manipulaitions : </h3> 
 <code>
-sudo apt-get update
-sudo apt-get install postfix
+sudo apt-get update<br>
+sudo apt-get install postfix<br>
+// configuration de postfix<br>
+sudo dpkg-reconfigure postfix<br>
 
 </code>
