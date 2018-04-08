@@ -9,10 +9,18 @@ ainsi que POSTFIX en tant que MTA
 <h3>Manipulations : </h3> 
 
 // container comme ubuntu ==> nécessite de spécifier l'état actif avec -t
-sudo docker run -d -t -p10025:10025 --name mailcontainer ubuntu
-sudo docker exec -ti mailcontainer /bin/bash
+`sudo docker run -d -t -p10025:10025 --name mailcontainer ubuntu`
+`sudo docker exec -ti mailcontainer /bin/bash`
 <br>
-Choisir 1 ==> pas de configuration.
+Choisir `1` ==> pour ne pas spécifier de configuration.
+
+Dans le fichier "main.conf.proto" : 
+Changer le hostname,
+`myhostname = wt3.ephec-ti.be`
+ainsi que le nom de domaine,
+`mydomain=wt3.ephec-ti.be`
+
+
 
 
 
