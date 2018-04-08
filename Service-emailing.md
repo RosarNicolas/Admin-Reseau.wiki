@@ -6,7 +6,7 @@
 Utilisation de dovecot comme serveur POP/IMAP
 ainsi que POSTFIX en tant que MTA
 <br>
-<h3>Manipulaitions : </h3> 
+<h3>Manipulations : </h3> 
 
 `sudo apt-get update` <br>
 `sudo apt-get install postfix` <br>
