@@ -11,7 +11,8 @@ ainsi que POSTFIX en tant que MTA
 // container comme ubuntu ==> nécessite de spécifier l'état actif avec -t
 sudo docker run -d -t -p10025:10025 --name mailcontainer ubuntu
 sudo docker exec -ti mailcontainer /bin/bash
-
+<br>
+Choisir 1 ==> pas de configuration.
 
 
 
