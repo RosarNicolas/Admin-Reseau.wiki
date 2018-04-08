@@ -20,12 +20,16 @@ Changer le hostname,
 ainsi que le nom de domaine,
 `mydomain=wt3.ephec-ti.be`
 
+décommenter:
+myorigin avec $hostnamle
+
+aussi,
+inet_interfaces avec all et celui avec localhost
 
 
+mydestination avec $myhostname (le premier)
 
-
-
-
+home_mailbox (le maildir)
 
 
 
