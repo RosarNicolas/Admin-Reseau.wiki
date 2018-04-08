@@ -8,8 +8,9 @@ ainsi que POSTFIX en tant que MTA
 <br>
 <h3>Manipulations : </h3> 
 
-
-sudo docker container run -d -p10025:25 --name mailContainer ubuntu /bin/bash
+// container comme ubuntu ==> nécessite de spécifier l'état actif avec -t
+sudo docker run -d -t -p10025:10025 --name mailcontainer ubuntu
+sudo docker exec -ti mailcontainer /bin/bash
 
 
 
