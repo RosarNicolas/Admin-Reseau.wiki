@@ -24,8 +24,8 @@ https://54.37.65.113:10000 <br>
 
 
 ### Nouvelle configuration sans interface graphique : 
-`docker run -d --name=bind --dns=54.37.65.113 \
-      --publish=54.37.65.113:53:53/udp \
-      --volume=/srv/docker/bind:/data \
-      --env='ROOT_PASSWORD=mdpLOL' \
-      bind:latest`
+`> docker run -d --name=bind --dns=54.37.65.113 \
+>       --publish=54.37.65.113:53:53/udp \
+>       --volume=/srv/docker/bind:/data \
+>       --env='ROOT_PASSWORD=mdpLOL' \
+>       bind:latest`
