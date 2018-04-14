@@ -2,7 +2,7 @@
 ## Jordan, Nicolas:
 <ul><li>DNS</li></ul>
 
-** Nicolas :**
+** Nicolas :
 <ul><li>Sites web</li></ul>
 
 **Loïc :**
