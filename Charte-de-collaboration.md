@@ -1,17 +1,17 @@
-### Implication:
-Jordan, Nicolas:
+## Implication:
+## Jordan, Nicolas:
 <ul><li>DNS</li></ul>
 <br>
 
-Nicolas :
+## Nicolas :
 <ul><li>Sites web</li></ul>
 <br>
 
-Loïc :
+## Loïc :
 <ul><li>mysql</li></ul>
 <br>
 
-Nicolas, Loïc :
+## Nicolas, Loïc :
 <ul><li>wiki</li>
 <li>fail2ban</li>
 <li>cahier des charges</li>
@@ -19,8 +19,8 @@ Nicolas, Loïc :
 <br>
 
 
-### Présence: 
+## Présence: 
 
-### Respect échéances:
+## Respect échéances:
 
-### Efficacité réunions:
+## Efficacité réunions:
