@@ -1,11 +1,14 @@
 ### Implication:
-Jordan, Nicolas:
+**Jordan, Nicolas:**
 *  DNS <br>
-Nicolas : 
+
+**Nicolas : **
 * Sites web<br>
-Loïc : 
+
+**Loïc : **
 * mysql<br>
-Nicolas, Loïc : 
+
+**Nicolas, Loïc :** 
 * wiki, fail2ban, cahier des charges<br>
 
 
