@@ -29,10 +29,11 @@ https://54.37.65.113:10000 <br>
 `sudo docker pull yeasy/bind:latest`
 
 ## Mise en place du container
-> docker run -d --name=bind --dns=54.37.65.113 \
->       --publish=54.37.65.113:53:53/udp \
+> docker run -d --name=bindpasweb --dns=54.37.65.113 \
+>       --publish=54.37.65.113:54:54/udp \
 >       -v /srv/docker/bind:/data \
 >       -v /srv/docker/etc:/etc/bind \
 >       -v /srv/docker/zones:/var/lib/bind \
->       bind:latest
+>       yeasy/bind:latest
+
 
