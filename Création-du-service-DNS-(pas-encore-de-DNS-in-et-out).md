@@ -23,7 +23,7 @@ https://54.37.65.113:10000 <br>
 
 
 
-### Nouvelle configuration sans interface graphique : 
+# Nouvelle configuration sans interface graphique : 
 
 ## Obtention de l'image : 
 `sudo docker pull yeasy/bind:latest`
