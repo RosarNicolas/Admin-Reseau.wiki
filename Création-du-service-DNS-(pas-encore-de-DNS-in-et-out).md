@@ -39,8 +39,8 @@ https://54.37.65.113:10000 <br>
 // problème pour lancer démon
 
 ## Déclaration de zone : 
-`zone "reseau.fr" {`
-                `type master;`
-                `file "/etc/bind/db.reseau.fr";`
-                `allow-transfer { 192.168.0.2; };`
-        `};`
+> zone "wt3.ephec-ti.be" {
+>                 type master;
+>                 file "/etc/bind/wt3.ephec-ti.be";
+>                 allow-transfer { /*adresse ip d'un serveur DNS esclave*/; };
+>         };
