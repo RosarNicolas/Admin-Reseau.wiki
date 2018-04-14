@@ -24,14 +24,15 @@ https://54.37.65.113:10000 <br>
 
 
 ### Nouvelle configuration sans interface graphique : 
+
+## Obtention de l'image : 
+`sudo docker pull yeasy/bind:latest`
+
+## Mise en place du container
 > docker run -d --name=bind --dns=54.37.65.113 \
 >       --publish=54.37.65.113:53:53/udp \
 >       -v /srv/docker/bind:/data \
 >       -v /srv/docker/etc:/etc/bind \
 >       -v /srv/docker/zones:/var/lib/bind \
->       --env='ROOT_PASSWORD=mdpLOL' \
 >       bind:latest
-
-## Obtention de l'image : 
-`sudo docker pull yeasy/bind:latest`
 
