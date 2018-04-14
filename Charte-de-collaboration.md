@@ -2,10 +2,10 @@
 ## Jordan, Nicolas:
 <ul><li>DNS</li></ul>
 
-## Nicolas :
+** Nicolas :**
 <ul><li>Sites web</li></ul>
 
-## Loïc :
+**Loïc :**
 <ul><li>mysql</li></ul>
 
 ## Nicolas, Loïc :
