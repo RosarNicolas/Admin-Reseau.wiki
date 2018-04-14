@@ -1,14 +1,14 @@
 ## Implication:
-## Jordan, Nicolas:
+### Jordan, Nicolas:
 <ul><li>DNS</li></ul>
 
-** Nicolas :
+### Nicolas :
 <ul><li>Sites web</li></ul>
 
-**Loïc :**
+### Loïc :
 <ul><li>mysql</li></ul>
 
-## Nicolas, Loïc :
+### Nicolas, Loïc :
 <ul><li>wiki</li>
 <li>fail2ban</li>
 <li>cahier des charges</li>
