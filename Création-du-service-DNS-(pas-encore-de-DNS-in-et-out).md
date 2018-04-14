@@ -28,7 +28,7 @@ https://54.37.65.113:10000 <br>
 ## Obtention de l'image : 
 `sudo docker pull yeasy/bind:latest`
 
-## Mise en place du container
+## Mise en place du container : 
 > docker run -d --name=bindpasweb --dns=54.37.65.113 \
 >       --publish=54.37.65.113:54:54/udp \
 >       -v /srv/docker/bind:/data \
@@ -39,8 +39,17 @@ https://54.37.65.113:10000 <br>
 // problème pour lancer démon
 
 ## Déclaration de zone : 
+// Mettre esclave par rapport au DNS du prof?
 > zone "wt3.ephec-ti.be" {
 >                 type master;
 >                 file "/etc/bind/wt3.ephec-ti.be";
 >                 allow-transfer { /*adresse ip d'un serveur DNS esclave*/; };
 >         };
+
+## Configuration de base : 
+Copie d'une configuration de base
+> cp /etc/bind/db.local /etc/bind/wt3.ephec-ti.be
+
+Modification du fichier
+/* ... */
+
