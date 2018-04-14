@@ -1,8 +1,8 @@
 ### Implication:
-**Jordan, Nicolas:**
-*  DNS <br>
+Jordan, Nicolas:
+<ul><li>DNS</li></ul> DNS <br>
 
-**Nicolas : **
+Nicolas :
 * Sites web<br>
 
 **Loïc : **
