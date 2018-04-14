@@ -1,15 +1,22 @@
 ### Implication:
 Jordan, Nicolas:
-<ul><li>DNS</li></ul> DNS <br>
+<ul><li>DNS</li></ul>
+<br>
 
 Nicolas :
-* Sites web<br>
+<ul><li>Sites web</li></ul>
+<br>
 
-**Loïc : **
-* mysql<br>
+Loïc :
+<ul><li>mysql</li></ul>
+<br>
 
-**Nicolas, Loïc :** 
-* wiki, fail2ban, cahier des charges<br>
+Nicolas, Loïc :
+<ul><li>wiki</li>
+<li>fail2ban</li>
+<li>cahier des charges</li>
+</ul>
+<br>
 
 
 ### Présence: 
