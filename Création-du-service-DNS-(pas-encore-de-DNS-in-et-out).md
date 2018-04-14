@@ -36,4 +36,11 @@ https://54.37.65.113:10000 <br>
 >       -v /srv/docker/zones:/var/lib/bind \
 >       yeasy/bind:latest
 
+// problème pour lancer démon
 
+## Déclaration de zone : 
+`zone "reseau.fr" {`
+                `type master;`
+                `file "/etc/bind/db.reseau.fr";`
+                `allow-transfer { 192.168.0.2; };`
+        `};`
