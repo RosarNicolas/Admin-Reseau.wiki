@@ -20,3 +20,12 @@
 ### Connexion à cette interface avec le login et mot de passe:
 https://54.37.65.113:10000 <br>
 **Se loger, aller dans l'onglet server => bind dns server.**
+
+
+
+### Nouvelle configuration sans interface graphique : 
+`docker run -d --name=bind --dns=54.37.65.113 \
+      --publish=54.37.65.113:53:53/udp \
+      --volume=/srv/docker/bind:/data \
+      --env='ROOT_PASSWORD=mdpLOL' \
+      bind:latest`
