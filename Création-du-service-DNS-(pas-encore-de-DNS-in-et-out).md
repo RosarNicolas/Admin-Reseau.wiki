@@ -51,25 +51,24 @@ Copie d'une configuration de base
 > cp /etc/bind/db.local /etc/bind/wt3.ephec-ti.be
 
 Modification du fichier
-`
-$TTL 604800     ; 1 semaine
- $ORIGIN wt3.ephec-ti.be
- @       IN SOA  ns1.wt3.ephec-ti.be. he201426.students.ephec.be (
-                                  2018041700  ;serial
-                                  3600       ; refresh (1 hour)
-                                  3000       ; retry (50 minutes)
-                                  4619200    ; expire (7 weeks 4 days 11 hours 6 minutes 40 seconds)
-                                 604800     ; minimum (1 week)
-                                 )
 
- @               IN      NS      ns1.wt3.ephec-ti.be.
- @               IN      MX      mx1
- ns1             IN      A       // mettre hostname bind
- mx1             IN      A       // mettre hostname mail
- vit             IN      A       // mettre hostname vitrine
- business        IN      A       // mettre hostname b2b
- int             IN      A       // mettre hostname intranet
- vitrine         IN      CNAME   vit
- b2b             IN      CNAME   business
- intranet        IN      CNAME   int 
-`
+> $TTL 604800     ; 1 semaine
+>  $ORIGIN wt3.ephec-ti.be
+>  @       IN SOA  ns1.wt3.ephec-ti.be. he201426.students.ephec.be (
+>                                   2018041700  ;serial
+>                                   3600       ; refresh (1 hour)
+>                                   3000       ; retry (50 minutes)
+>                                   4619200    ; expire (7 weeks 4 days 11 hours 6 minutes 40 seconds)
+>                                  604800     ; minimum (1 week)
+>                                  )
+
+>  @               IN      NS      ns1.wt3.ephec-ti.be.
+>  @               IN      MX      mx1
+>  ns1             IN      A       // mettre hostname bind
+>  mx1             IN      A       // mettre hostname mail
+>  vit             IN      A       // mettre hostname vitrine
+>  business        IN      A       // mettre hostname b2b
+>  int             IN      A       // mettre hostname intranet
+>  vitrine         IN      CNAME   vit
+>  b2b             IN      CNAME   business
+>  intranet        IN      CNAME   int 
