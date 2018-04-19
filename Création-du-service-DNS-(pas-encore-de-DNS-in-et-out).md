@@ -88,7 +88,7 @@ named.conf.local ==> modifier pour obtenir ceci :
 > zone "wt3.ephec-ti.be" {
 >                 type master;
 >                 file "/data/bind/etc/zones/db.wt3.ephec-ti.be";
->                 allow-transfer { /*adresse ip d'un serveur DNS esclave*/; };
+>                 allow-transfer { 127.0.0.1; }; // n'autoriser la récursion qu'en local
 >         };
 
 reload le bind:
