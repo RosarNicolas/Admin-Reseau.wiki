@@ -72,3 +72,21 @@ Modification du fichier
 > vitrine         IN      CNAME   vit
 > b2b             IN      CNAME   business
 > intranet        IN      CNAME   int 
+
+
+
+
+
+
+
+
+
+
+
+Les fichiers de config se trouvent dans /srv/docker/bind/bind/etc.
+
+named.confd.options ==> mettre l'ip 8.8.8.8 dans forwarders en enlevant les commentaires.
+
+
+
+
