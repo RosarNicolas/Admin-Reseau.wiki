@@ -6,7 +6,7 @@
     docker run -d --name=bind --dns=54.37.65.113 \
       --publish=54.37.65.113:53:53/udp \
       --volume=/srv/docker/bind:/data \
-      --env='ROOT_PASSWORD=mdpLOL' \
+      --env='WEBMIN-ENABLED=false' \
       sameersbn/bind:latest
 ### Légende :
     --name        = nom du conteneur = bind
@@ -42,9 +42,10 @@ https://54.37.65.113:10000 <br>
 // Mettre esclave par rapport au DNS du prof?
 > zone "wt3.ephec-ti.be" {
 >                 type master;
->                 file "/etc/bind/wt3.ephec-ti.be";
+>                 file "/data/bind/etc/zones/db.wt3.ephec-ti.be";
 >                 allow-transfer { /*adresse ip d'un serveur DNS esclave*/; };
 >         };
+
 
 ## Configuration de base : 
 Copie d'une configuration de base
@@ -52,26 +53,21 @@ Copie d'une configuration de base
 
 Modification du fichier
 
-> $TTL 604800     ; 1 semaine
-> $ORIGIN wt3.ephec-ti.be
-> @       IN SOA  ns1.wt3.ephec-ti.be. he201426.students.ephec.be (
->                                   2018041700  ;serial
+> $TTL 3600 ; 1 hour
+> $ORIGIN wt3.ephec-ti.be.
+> @       IN SOA  ns1.wt3.ephec-ti.be. he201426.wt3.ephec-ti.be. (
+>                                   2018041901 ;serial
 >                                   3600       ; refresh (1 hour)
 >                                   3000       ; retry (50 minutes)
 >                                   4619200    ; expire (7 weeks 4 days 11 hours 6 minutes 40 seconds)
->                                  604800     ; minimum (1 week)
->                                  )
+>                                   604800     ; minimum (1 week)
+>                                   )
 
 > @               IN      NS      ns1.wt3.ephec-ti.be.
-> @               IN      MX      mx1
-> ns1             IN      A       // mettre hostname bind
-> mx1             IN      A       // mettre hostname mail
-> vit             IN      A       // mettre hostname vitrine
-> business        IN      A       // mettre hostname b2b
-> int             IN      A       // mettre hostname intranet
-> vitrine         IN      CNAME   vit
-> b2b             IN      CNAME   business
-> intranet        IN      CNAME   int 
+> ns1				IN		A		54.37.65.113
+> www				IN		A		54.37.65.113
+> b2b				IN		A		54.37.65.115
+> intranet		IN		A		54.37.65.107	
 
 
 
@@ -95,4 +91,10 @@ named.conf.local ==> modifier pour obtenir ceci :
 >                 allow-transfer { /*adresse ip d'un serveur DNS esclave*/; };
 >         };
 
+reload le bind:
+sudo docker kill -s HUP [nom du container]
+sudo docker kill -s HUP bind
 
+
+Voir les logs:
+sudo docker logs bind
