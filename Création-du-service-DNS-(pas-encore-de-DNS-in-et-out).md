@@ -87,6 +87,12 @@ Les fichiers de config se trouvent dans /srv/docker/bind/bind/etc.
 
 named.confd.options ==> mettre l'ip 8.8.8.8 dans forwarders en enlevant les commentaires.
 
+named.conf.local ==> modifier pour obtenir ceci : 
 
+> zone "wt3.ephec-ti.be" {
+>                 type master;
+>                 file "/data/bind/etc/zones/db.wt3.ephec-ti.be";
+>                 allow-transfer { /*adresse ip d'un serveur DNS esclave*/; };
+>         };
 
 
