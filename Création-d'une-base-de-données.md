@@ -54,19 +54,19 @@
 
 ## CREER LES TABLES
 
-    mysql> create table user(<br>
-        -> NOM varchar(20) not null,<br>
-        -> PRENOM varchar(10) not null,<br>
-        -> CLASSE char(4) not null,<br>
-        -> primary key (NOM,PRENOM,CLASSE));<br>
+    create table user(<br>
+    NOM varchar(20) not null,<br>
+    PRENOM varchar(10) not null,<br>
+    CLASSE char(4) not null,<br>
+    primary key (NOM,PRENOM,CLASSE));<br>
 
-    mysql> create table products(
-        -> ID int not null auto_increment,
-        -> NOM varchar(40) not null
-        -> DESCRIPTION varchar(100) not null,
-        -> PRIX float(8,2) not null,
-        -> QUANTITE int not null,
-        -> primary key (ID));
+    create table products(
+    ID int not null auto_increment,
+    NOM varchar(40) not null
+    DESCRIPTION varchar(100) not null,
+    PRIX float(8,2) not null,
+    QUANTITE int not null,
+    primary key (ID));
 
 ## INSERER LES DONNEES
 
