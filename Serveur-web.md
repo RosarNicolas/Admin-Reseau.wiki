@@ -27,13 +27,13 @@ CREATION DU VOLUME
 -------------------------------
     "docker volume create mon_volume"
     
-Voir où il se retrouve:
+Voir où le volume se trouve:
     "docker volume inspect mon_volume"
     
-Le mettre ailleurs:
-    "mv /var/lib/docker/volumes/mon_volume /home/nicolas/serveurWeb"
+Le déplacer dans la structure liée au github:
+    "mv /var/lib/docker/volumes/mon_volume /home/nicolas/Admin-Reseau"
     
-Mettre page HTML du dossier github dans le volume dans la directory "_data"
+Mettre la page web dans le dossier idoine sur le github et effectuer un pull sur le vps.
 
 
 -------------------------------
