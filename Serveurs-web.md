@@ -1,4 +1,4 @@
-## Comment l'avons-nous créé et pourquoi ? : 
+## Comment les avons-nous créé et pourquoi ? : 
 
 <p>Création d'un conteneur pour chaque site web.
 Nous avons choisi de conserver le même Docker file pour créer chaque conteneur contenant chacun un site web.
@@ -6,10 +6,10 @@ Par facilité, nous avons décidé d'héberger un site web sur chaque vps.
 </p>
 <p>
 En plus de cela, nous avons créé un volume partagé entre notre vps et le conteneur lorsque celui-ci est créé.
-Les documents se trouvant dans le fichier partagé 
-"/home/[VPS_USER]/Admin-Reseau/volume_vitrine"
-exemple sur le vps517673 : 
-"/home/nicolas/Admin-Reseau/mon_volume"
+Les documents se trouvant dans le fichier partagé <br>
+"/home/[VPS_USER]/Admin-Reseau/volume_vitrine"<br>
+Exemple sur le vps517673 : <br>
+"/home/nicolas/Admin-Reseau/mon_volume"<br>
 </p>
 Pour mettre les dossiers dans ce volume, nous devons effectuer un pull depuis notre github sur lequel se trouve un dossier avec le même nom que le volume.
 </p>
