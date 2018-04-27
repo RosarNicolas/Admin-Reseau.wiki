@@ -75,5 +75,5 @@ Il faut envoyer le fichier dynamiquement en utilisant un volume ==> dossier part
 -------------------------------
 A TESTER
 -------------------------------
-http://54.37.65.113:81/vitrine.html.php
-http://54.37.65.113:82/intranet.html.php
+Le site vitrine se trouve à l'adresse : 
+www.wt3.ephec-ti.be
