@@ -46,21 +46,18 @@ A l'endroit où se trouve le docker file !!! Ne pas oublier le point !!!
 CREATION DU CONTENEUR
 -------------------------------
 Paramètres : 
-  // conteneur 80 et hôte 80 (le premier)
-  // tenter avec volume :
-  //"docker run -p 80:80 -d --name [conteneur name] -v /home/nicolas/serveurWeb/mon_volume:/var/www/html [web]
-  // endroit du volume sur conteneur web ==> "/var/www/html"
-  // MAIS copie manuelle du dossier github partagé (à mettre à jour avec "git pull origin master")
-  // et copier fichiers nécessaires (.html, css ...) dans le volume partagé
+  // conteneur 80 et hôte 80 (le premier)<br>
+  // tenter avec volume :<br>
+  //"docker run -p 80:80 -d --name [conteneur name] -v /home/nicolas/serveurWeb/mon_volume:/var/www/html [web]<br>
+  // endroit du volume sur conteneur web ==> "/var/www/html"<br>
+  // MAIS copie manuelle du dossier github partagé (à mettre à jour avec "git pull origin master")<br>
+  // et copier fichiers nécessaires (.html, css ...) dans le volume partagé <br>
+  // :no_entry_sign: Nommé le fichier "index" (l'extension peut être ".php" ou ".html") :no_entry_sign: <br>
 
-// copier dans volume ce qui arrive via git hub
-sudo cp intranet/intranet.html mon_volume/intranet.html
-sudo cp vitrine/vitrine.html mon_volume/vitrine.html
 
-// conteneur vitrine
-"docker run -p 81:80 -d --name vitrine -v /home/nicolas/Admin-Reseau/mon_volume:/var/www/html web"
-// conteneur intranet
-"docker run -p 82:80 -d --name intranet -v /home/nicolas/Admin-Reseau/mon_volume:/var/www/html web"
+// conteneur (exemple) vitrine
+"docker run -p 80:80 -d --name vitrine -v /home/nicolas/Admin-Reseau/volume_vitrine:/var/www/html web"
+
 
 
 -------------------------------
