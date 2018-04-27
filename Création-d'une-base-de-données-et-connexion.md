@@ -54,7 +54,7 @@
     mysqldump docker_project > docker_project_backup.sql
 
 ## CREER LES TABLES
-    dans la database "admin"
+    dans la database "admini"
     create table user(
     NOM varchar(20) not null,
     PRENOM varchar(10) not null,
@@ -64,7 +64,7 @@
     dans la database "shop"
     create table products(
     ID int not null auto_increment,
-    NOM varchar(40) not null
+    NOM varchar(40) not null,
     DESCRIPTION varchar(100) not null,
     PRIX float(8,2) not null,
     QUANTITE int not null,
@@ -74,13 +74,13 @@
     ID int not null auto_increment,
     NOM varchar(40) not null,
     PRENOM varchar(10) not null,
-    BIRTHDATE timestamp not null,
+    BIRTHDATE date not null,
     ADDRESS varchar(300) not null,
     KEEPERS boolean not null,
     primary key (ID));
 
 ## INSERER LES DONNEES
-    dans "admin"
+    dans "admini"
     insert into user values("PERSYN", "Loic", "2TL1");
     insert into user values("VANKEERBERGHEN", "Jordan", "2TL1");
     insert into user values("ROSAR", "Nicolas", "2TL1");
@@ -90,10 +90,10 @@
     insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Jeu de Mikado en bois", "Grand traditionnel des jeux en bois, le Mikado.", 3.99, 33);
     insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Maisonnette Bois Summer Lodge", "Disponible uniquement chez Toys R Us.", 169.99, 15);
 
-    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Dupont", "Martin", "Rue Arsenal 32, 6044 Roux", true);
-    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Sournac", "Nicolas", "Rue Beauchamp 32, 6041 Jumet", true);
-    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Robin", "Muriel", "Rue Boulvin 11, 1348 LLN", false);
-    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Adam", "Pierre", "Chaussée de Fleurus 631, 6041 Jumet", false);
+    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Dupont", "Martin", '1998-07-24', "Rue Arsenal 32, 6044 Roux", true);
+    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Sournac", "Nicolas", '1995-09-21',"Rue Beauchamp 32, 6041 Jumet", true);
+    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Robin", "Muriel", '1969-08-04', "Rue Boulvin 11, 1348 LLN", false);
+    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Adam", "Pierre", '1955-06-12', "Chaussée de Fleurus 631, 6041 Jumet", false);
 
 ## VERIFIER LES DONNEES
      dans "admin"
