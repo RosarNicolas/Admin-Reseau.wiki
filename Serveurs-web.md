@@ -44,11 +44,9 @@ A l'endroit où se trouve le docker file !!! Ne pas oublier le point !!!
 
 -------------------------------
 CREATION DU CONTENEUR
-AVEC PORTS DEMANDES
 -------------------------------
-Créer le conteneur avec les ports adaptés:
-  //"docker run -p 8080:80 -d --name [conteneur name] [image name]"
-  // conteneur 80 et hote 80 (le premier)
+Paramètres : 
+  // conteneur 80 et hôte 80 (le premier)
   // tenter avec volume :
   //"docker run -p 80:80 -d --name [conteneur name] -v /home/nicolas/serveurWeb/mon_volume:/var/www/html [web]
   // endroit du volume sur conteneur web ==> "/var/www/html"
