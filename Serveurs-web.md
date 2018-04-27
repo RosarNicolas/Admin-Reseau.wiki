@@ -46,13 +46,13 @@ A l'endroit où se trouve le docker file !!! Ne pas oublier le point !!!
 CREATION DU CONTENEUR
 -------------------------------
 Paramètres : 
- // conteneur 80 et hôte 80 (le premier)<br>
- // tenter avec volume :<br>
- //"docker run -p 80:80 -d --name [conteneur name] -v /home/nicolas/serveurWeb/mon_volume:/var/www/html [web]<br>
- // endroit du volume sur conteneur web ==> "/var/www/html"<br>
- // MAIS copie manuelle du dossier github partagé (à mettre à jour avec "git pull origin master")<br>
- // et copier fichiers nécessaires (.html, css ...) dans le volume partagé <br>
- // :no_entry_sign: Nommé le fichier "index" (l'extension peut être ".php" ou ".html") :no_entry_sign: <br>
+ conteneur 80 et hôte 80 (le premier)<br>
+ tenter avec volume :<br>
+ `docker run -p 80:80 -d --name [conteneur name] -v /home/nicolas/serveurWeb/mon_volume:/var/www/html [web]`<br>
+ Place du volume dans le conteneur web ==> "/var/www/html"<br>
+ Copier les fichiers nécessaires (.html, css ...) dans le volume partagé sur le github <br>
+ ( Mettre à jour le github sur le vps avec la commande "git pull origin master")<br>
+ :no_entry_sign: Nommé le fichier "index" (l'extension peut être ".php" ou ".html") :no_entry_sign: <br>
 
 
 // conteneur (exemple) vitrine
