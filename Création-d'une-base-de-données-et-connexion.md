@@ -32,7 +32,8 @@
 ## CREER LA DB 
 
 ### Créer la db (en évitant l'erreur si une db du même nom existe déjà) :
-    create database if not exists docker_project;
+    create database if not exists admin;
+    create database if not exists shop;
 
 ### On peut voir la liste des db avec la commande :
     show databases;
@@ -53,13 +54,14 @@
     mysqldump docker_project > docker_project_backup.sql
 
 ## CREER LES TABLES
+    dans la database "admin"
+    create table user(
+    NOM varchar(20) not null,
+    PRENOM varchar(10) not null,
+    CLASSE char(4) not null,
+    primary key (NOM,PRENOM,CLASSE));
 
-    create table user(<br>
-    NOM varchar(20) not null,<br>
-    PRENOM varchar(10) not null,<br>
-    CLASSE char(4) not null,<br>
-    primary key (NOM,PRENOM,CLASSE));<br>
-
+    dans la database "shop"
     create table products(
     ID int not null auto_increment,
     NOM varchar(40) not null
@@ -68,19 +70,38 @@
     QUANTITE int not null,
     primary key (ID));
 
-## INSERER LES DONNEES
+    create table sellers(
+    ID int not null auto_increment,
+    NOM varchar(40) not null,
+    PRENOM varchar(10) not null,
+    BIRTHDATE timestamp not null,
+    ADDRESS varchar(300) not null,
+    KEEPERS boolean not null,
+    primary key (ID));
 
+## INSERER LES DONNEES
+    dans "admin"
     insert into user values("PERSYN", "Loic", "2TL1");
     insert into user values("VANKEERBERGHEN", "Jordan", "2TL1");
     insert into user values("ROSAR", "Nicolas", "2TL1");
 
+    dans "shop"
     insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Baril Kapla 200 pieces bois", "Kapla est un jeu de construction en pin des Landes destine a des enfants de 3 ans et plus.", 39.99, 53);
     insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Jeu de Mikado en bois", "Grand traditionnel des jeux en bois, le Mikado.", 3.99, 33);
     insert into products (NOM, DESCRIPTION, PRIX, QUANTITE) values ("Maisonnette Bois Summer Lodge", "Disponible uniquement chez Toys R Us.", 169.99, 15);
 
+    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Dupont", "Martin", "Rue Arsenal 32, 6044 Roux", true);
+    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Sournac", "Nicolas", "Rue Beauchamp 32, 6041 Jumet", true);
+    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Robin", "Muriel", "Rue Boulvin 11, 1348 LLN", false);
+    insert into sellers (NOM, PRENOM, BIRTHDATE, ADDRESS, KEEPERS) values ("Adam", "Pierre", "Chaussée de Fleurus 631, 6041 Jumet", false);
+
 ## VERIFIER LES DONNEES
+     dans "admin"
      select * from user;
+
+     dans "shop"
      select * from products;
+     select * from sellers;
 
 ## SE CONNECTER A LA DB
 
