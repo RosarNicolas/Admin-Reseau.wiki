@@ -32,7 +32,7 @@
 ## CREER LA DB 
 
 ### Créer la db (en évitant l'erreur si une db du même nom existe déjà) :
-    create database if not exists admin;
+    create database if not exists admini;
     create database if not exists shop;
 
 ### On peut voir la liste des db avec la commande :
