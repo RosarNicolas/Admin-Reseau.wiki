@@ -10,10 +10,9 @@ Les documents se trouvant dans le fichier partagé
 "/home/[VPS_USER]/Admin-Reseau/volume_vitrine"
 exemple sur le vps517673 : 
 "/home/nicolas/Admin-Reseau/mon_volume"
-Pour mettre les dossiers dans ce volume, nous devons effectuer un pull depuis notre github et copier les éléments dans le volume. (Il est possible de faire en sorte que les fichiers soient directement envoyé depuis le github partagé sur le vps mais n'a pas encore été réalisé (problèmes rencontrés pour ajouter de nouveaux volumes)).
 </p>
-
-
+Pour mettre les dossiers dans ce volume, nous devons effectuer un pull depuis notre github sur lequel se trouve un dossier avec le même nom que le volume.
+</p>
 
 
 -------------------------------
