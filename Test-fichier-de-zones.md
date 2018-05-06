@@ -21,12 +21,22 @@ $ORIGIN wt3.ephec-ti.be.
 @               IN      NS      ns1.wt3.ephec-ti.be.
 
 @               IN      MX      10 mail
+
 ns1             IN      A       54.37.65.113
+
 mail		IN      A       54.37.65.113
+
 web		IN	A	54.37.65.113
+
 vitrine         IN      CNAME	web
+
 intranet	IN      CNAME	web
+
 b2b		IN      CNAME	web
+
 smtp		IN	CNAME	mail
+
 pop3		IN	CNAME	mail
+
 imap		IN	CNAME	mail
+
