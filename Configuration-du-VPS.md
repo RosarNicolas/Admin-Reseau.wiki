@@ -39,3 +39,18 @@ Modifier fichier “sshd_config” pour mettre
 -	PermitRootLogin  no (ne pas permettre au root de se co en ssh)
 -	PasswordAuthentication  no  (enlever co par mdp pour tout le monde)
 
+
+Désactiver  connexion ssh pour root :
+-	Vi /etc/ssh/sshd_config
+-	PermitLoginRoot no
+-	/etc/init/d/sshd restart
+Désactiver l’authentification par mot de passe :
+-	Vi /etc/ssh/sshd_config
+-	PasswordAuthentification no
+Appuyer sur CTRL + X suivi de « Y » et « entrée » pour enregistrer et quitter
+-	Ssh-agent (pour éviter de devoir retaper la pass phrase à chaque fois qu’on sollicite l’utilisation de la clé privée).
+
+
+
+
+Service sshd reload
