@@ -29,7 +29,7 @@ Ajout user prof sur vps:
 
 Ajouter clé prof :
 « Scp vvandens.pub vvandens@vps517673.ovh.net:/home/vvandens »
-Créer répertoire « authorized_keys »
+Créer fichier « authorized_keys »
 
 Copier clé privée de la prof dans « authorized_keys » (un fichier que j’ai créé) :
 « cat vvandens.pub > authorized_keys “
