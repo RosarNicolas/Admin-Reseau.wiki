@@ -21,7 +21,7 @@
     # findtime ==> ban un hote si il a dépassé les maxentry durant ce findtime
     # 86400 = 1 jour
     findtime = 86400
-    maxtry = 5
+    maxretry = 5
     
     [f2b-loop2]
     enabled = true
