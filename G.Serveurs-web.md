@@ -1,5 +1,5 @@
 !!! créer container !!!
-sudo docker run -dti -p 80:80 --name web -v /home/loic/Admin-Reseau/volumeWeb:/var/www/html ubunt
+sudo docker run -dti -p 80:80 --name web -v /home/loic/Admin-Reseau/volumeWeb:/var/www/html ubuntu
 !!! créer container !!!
 
 ## Comment les avons-nous créé et pourquoi ? : 
