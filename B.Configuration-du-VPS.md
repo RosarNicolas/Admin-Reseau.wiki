@@ -47,8 +47,7 @@ Désactiver  connexion ssh pour root :
 Désactiver l’authentification par mot de passe :
 -	Vi /etc/ssh/sshd_config
 -	PasswordAuthentification no
-Appuyer sur CTRL + X suivi de « Y » et « entrée » pour enregistrer et quitter
--	Ssh-agent (pour éviter de devoir retaper la pass phrase à chaque fois qu’on sollicite l’utilisation de la clé privée).
+
 
 
 
