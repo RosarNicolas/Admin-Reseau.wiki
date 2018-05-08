@@ -1,3 +1,7 @@
+!!! créer container !!!
+sudo docker run -dti -p 80:80 --name web -v /home/loic/Admin-Reseau/volumeWeb:/var/www/html ubunt
+!!! créer container !!!
+
 ## Comment les avons-nous créé et pourquoi ? : 
 
 <p>Création d'un conteneur pour chaque site web.
