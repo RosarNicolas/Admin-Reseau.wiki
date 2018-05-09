@@ -91,21 +91,20 @@ Ex:
 - intranet.conf
 - b2b.conf
 
-`
-<VirtualHost *:80>
-  ServerAdmin he201426@wt3.ephec-ti.be
-  ServerName vitrine.wt3.ephec-ti.be
-  DocumentRoot /var/www/html/vitrine/index.php
+# config virtual host
+    <VirtualHost *:80>
+        ServerAdmin he201426@wt3.ephec-ti.be
+        ServerName vitrine.wt3.ephec-ti.be
+        DocumentRoot /var/www/html/vitrine/index.php
 
-  <Directory /var/www/html/vitrine/>
-      Options Indexes FollowSymLinks MultiViews
-      AllowOverride All
-      Order deny,allow
-      Allow from all
-  </Directory>
+        <Directory /var/www/html/vitrine/>
+            Options Indexes FollowSymLinks MultiViews
+            AllowOverride All
+            Order deny,allow
+            Allow from all
+        </Directory>
 
-  ErrorLog ${APACHE_LOG_DIR}/error.log
-  CustomLog ${APACHE_LOG_DIR}/access.log combined
+    ErrorLog ${APACHE_LOG_DIR}/error.log
+    CustomLog ${APACHE_LOG_DIR}/access.log combined
 
-</VirtualHost>
- `
+    </VirtualHost>
