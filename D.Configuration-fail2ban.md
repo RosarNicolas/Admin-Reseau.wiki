@@ -5,11 +5,7 @@
     cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
 
 ### Ensuite créer le fichier <u>/etc/fail2ban/filter.d/f2b-loop.conf</u> et y inclure :
-    [INCLUDES]
-    Before = common.conf
-    [Definition]
-    failregex = \]\s+Ban\s+<HOST>
-    ignoreregex = \[f2b-loop.*\]\s+Ban\s+<HOST>
+    
 
 
 ### Enfin changer <u>/etc/fail2ban/jail.local</u> selon ses choix
