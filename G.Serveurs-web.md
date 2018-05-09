@@ -91,7 +91,7 @@ Ex:
 - intranet.conf
 - b2b.conf
 
-``
+`
 <VirtualHost *:80>
   ServerAdmin he201426@wt3.ephec-ti.be
   ServerName vitrine.wt3.ephec-ti.be
@@ -108,4 +108,4 @@ Ex:
   CustomLog ${APACHE_LOG_DIR}/access.log combined
 
 </VirtualHost>
- ``
+ `
