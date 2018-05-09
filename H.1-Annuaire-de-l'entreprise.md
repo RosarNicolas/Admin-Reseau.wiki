@@ -1,38 +1,27 @@
 ### Admin du réseau : 
-[6001]
-fullname = Nicolas Rosar
+[6001] Nicolas Rosar
 
-[6002]
-fullname = Loic Persyn
+[6002] Loic Persyn
 
-[6003]
-fullname = Jordan Vankeerberghen
+[6003] Jordan Vankeerberghen
 
 ### Direction : 
-[201]
-fullname = Directeur
+[201] Directeur
 
-[205]
-fullname = Secretaire
+[205] Secretaire
 
 ### Bureau :
-[301]
-fullname = Employe 1
+[301] Employe 1
 
-[302]
-fullname = Employe 2
+[302] Employe 2
 
 ### Hangar :
-[501]
-fullname = Ouvrier 1
+[501] Ouvrier 1
 
-[502]
-fullname = Ouvrier 2
+[502] Ouvrier 2
 
-### Atelier:
-[701]
-fullname = Magasinier 1
+### Atelier :
+[701] Magasinier 1
 
-[702]
-fullname = Magasinier 2
+[702] Magasinier 2
 
