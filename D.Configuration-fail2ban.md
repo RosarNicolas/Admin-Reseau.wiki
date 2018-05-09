@@ -5,7 +5,7 @@
     cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
 
 ### Ensuite créer le fichier <u>/etc/fail2ban/filter.d/f2b-loop.conf</u> et y inclure :
-    https://github.com/RosarNicolas2TL1/Admin-Reseau/tree/master/config/fail2ban/f2b-loop.conf
+https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/config/fail2ban/etc_fail2ban_filter.d_f2b-loop.conf
 
 
 ### Enfin changer <u>/etc/fail2ban/jail.local</u> selon ses choix
