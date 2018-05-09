@@ -1,3 +1,4 @@
+# fichier de zones
 // tentative pour recréer le fichier de zone
 $TTL 86400
 $ORIGIN wt3.ephec-ti.be.
