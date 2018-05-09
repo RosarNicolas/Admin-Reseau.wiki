@@ -8,8 +8,10 @@
 https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/config/fail2ban/etc_fail2ban_filter.d_f2b-loop.conf
 
 
+
 ### Enfin changer <u>/etc/fail2ban/jail.local</u> selon ses choix
 https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/config/fail2ban/etc_fail2ban_jail.local
+
 
 Par défaut ==> uniquement ssh est protégé par fail2ban
 
