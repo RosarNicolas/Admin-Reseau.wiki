@@ -1,5 +1,12 @@
-Sur la VM, générer une nouvelle pair avec ssh-keygen avec un user sur ma VM. Clés RSA 4096 bits.
-« ssh-keygen -t rsa -b 4096 »
+Sur le shell de la Virtual Machine, générer une nouvelle paire de clés sur 4096 bits : <br><br>
+`ssh-keygen -t rsa -b 4096`
+
+Dans le répertoire .ssh et observer le contenu. Devrait s'y trouver 2 fichiers de clés (id_rsa.pub et id_rsa). La première peut être ouverte en lecture et écriture par l'utilisateur root et en mode lecture par tous les utilisateurs.<br><br>
+'''ls -a 
+cd .ssh
+ls
+'''
+
 
 Aller dans le répertoire « /.ssh/ » et observer contenu. C’est un dossier caché (-a)
 « cd .ssh »
