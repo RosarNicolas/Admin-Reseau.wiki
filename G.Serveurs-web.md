@@ -81,8 +81,11 @@ www.wt3.ephec-ti.be
 Virtual Hosting
 -------------------------------
 Copier le fichier "000-default.conf" 
+
 (se trouvant dans le conteneur web à l'emplacement "/etc/apache2/sites-available/000-default.conf")
+
 Et le mettre dans le dossier "/etc/apache2/" avec le nom du site adapté.
+
 Ex:
 - vitrine.conf
 - intranet.conf
