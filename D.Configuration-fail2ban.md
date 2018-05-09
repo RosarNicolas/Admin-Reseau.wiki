@@ -11,7 +11,7 @@ https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/config/fail2ban/etc
 ### Enfin changer <u>/etc/fail2ban/jail.local</u> selon ses choix
 https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/config/fail2ban/etc_fail2ban_jail.local
 
-Par défaut ==> que ssh est protéger avec fail2ban
+Par défaut ==> uniquement ssh protéger avec fail2ban
 
 Ajout en changeant en "true" pour protéger d'autres services
 
