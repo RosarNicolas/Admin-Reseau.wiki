@@ -17,14 +17,6 @@
     sameersbn = mise en place d'une interface web pour l'administration.
 
 
-## Déclaration de zone : 
-    zone "wt3.ephec-ti.be" {
-                     type master;
-                     file "/data/bind/etc/zones/db.wt3.ephec-ti.be";
-                     allow-transfer { /*adresse ip d'un serveur DNS esclave*/; };
-    };
-
-
 ## Configuration de base : 
     cp /etc/bind/db.local /etc/bind/wt3.ephec-ti.be
 Copier le fichier de configuration par défaut en le renommant avec le nom de domaine voulu (p.ex.)
@@ -48,9 +40,9 @@ Copier le fichier de configuration par défaut en le renommant avec le nom de do
 
 
 
+## Déclaration de zone & résolveur : 
 ### Les fichiers de config se trouvent dans /srv/docker/bind/bind/etc.
 
-    named.confd.options ==> mettre l'ip 8.8.8.8 dans forwarders en enlevant les commentaires.
 
     named.conf.local ==> modifier pour obtenir ceci : 
 
@@ -59,6 +51,10 @@ Copier le fichier de configuration par défaut en le renommant avec le nom de do
                      file "/data/bind/etc/zones/db.wt3.ephec-ti.be";
                      allow-transfer { 127.0.0.1; }; // n'autoriser la récursion qu'en local
         };
+
+### Résolveur
+    named.confd.options ==> mettre l'ip 8.8.8.8 dans forwarders en enlevant les commentaires.
+Actuellement, nous utilisons le résolveur de google
 
 ### reload le bind
     sudo docker kill -s HUP [nom du container]
