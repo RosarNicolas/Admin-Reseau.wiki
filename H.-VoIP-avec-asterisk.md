@@ -83,17 +83,17 @@ Modifier le fichier /etc/asterisk/sip.conf et modifiez la ligne :
 # Voir le fichier de config suivant pour visualiser les users et la config : 
 https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/config/asterisk/etc_asterisk_users.conf
 
-Explications : 
-[6002] –> Numéro SIP
-type=friend –> type d’objet SIP, friend = utilisateur
-host=dynamic –> Vous pouvez vous connecter a ce compte SIP a partir de n’importe quelle adresse IP
-dtmfmode=rfc2833 –> type de rfc utilisé
-disallow=all –> Désactivation de tous les codecs
-allow=ulaw –> Activation du codec µlaw
-fullname = Albert DUPONT –> Prénom et NOM de l’utilisateur (ce qui sera afficher sur le téléphone lors d’un appel)
-username = adupont –> Nom d’utilisateur
-secret=secret –> Mot de passe du compte SIP
-context = work –> Contexte (on verra ça dans le fichier extensions.conf)
+# Explications d'un exemple de user : 
+    [6002] –> Numéro SIP
+    type=friend –> type d’objet SIP, friend = utilisateur
+    host=dynamic –> Vous pouvez vous connecter a ce compte SIP a partir de n’importe quelle adresse IP
+    dtmfmode=rfc2833 –> type de rfc utilisé
+    disallow=all –> Désactivation de tous les codecs
+    allow=ulaw –> Activation du codec µlaw
+    fullname = Albert DUPONT –> Prénom et NOM de l’utilisateur (ce qui sera afficher sur le téléphone lors d’un appel)
+    username = adupont –> Nom d’utilisateur
+    secret=secret –> Mot de passe du compte SIP
+    context = work –> Contexte (on verra ça dans le fichier extensions.conf)
 <br>
 Une fois le fichier users.conf enregistré allez dans la console Asterisk, tapez reload en enfin tapez la commande sip show users. (apparaissent les 2 users crées)
 <br>
