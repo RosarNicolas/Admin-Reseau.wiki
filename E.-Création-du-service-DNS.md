@@ -17,8 +17,6 @@
     sameersbn = mise en place d'une interface web pour l'administration.
 
 
-# Nouvelle configuration sans interface graphique : 
-
 ## Déclaration de zone : 
     zone "wt3.ephec-ti.be" {
                      type master;
