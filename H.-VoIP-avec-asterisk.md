@@ -127,5 +127,5 @@ Our users can't call each other yet
     externip= 54.37.65.136
     srvlookup=yes
 
-Now you can download X-LITE and configure it
+Now you can download X-LITE and configure it <br>
 http://denisrosenkranz.com/tuto-installer-et-configurer-asterisk-sous-debian-6-et-ubuntu/
