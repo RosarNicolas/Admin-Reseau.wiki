@@ -107,6 +107,9 @@
 
     docker exec -it mysql101 mysql -uroot -p
 
+    On peut récupérer le mot de passe du root avec : 
+    sudo docker logs mysql101 2>&1 | grep GENERATED
+
 ## Sélectionner la database à utiliser :
     use DB_NAME
 
