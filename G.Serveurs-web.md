@@ -19,36 +19,33 @@ Pour mettre les dossiers dans ce volume, nous devons effectuer un pull depuis no
 </p>
 
 
--------------------------------
-### Créer la structure de fichier suivante :
-###  ./Dockerfile                                                
-###  ./apache-config.conf                                        
--------------------------------
+
+## Créer la structure de fichier suivante                                
+
+./Dockerfile                                                
+./apache-config.conf   
 
 
--------------------------------
-CREATION DU VOLUME
--------------------------------
+## Créer le volume
+
     "docker volume create mon_volume"
     
-Voir où le volume se trouve:
+### Voir où le volume se trouve:
     "docker volume inspect mon_volume"
     
-Le déplacer dans la structure liée au github:
+### Le déplacer dans la structure liée au github:
     "mv /var/lib/docker/volumes/mon_volume /home/nicolas/Admin-Reseau"
     
 Mettre la page web dans le dossier idoine sur le github et effectuer un pull sur le vps.
 
 
--------------------------------
-CREATION DE L'IMAGE
-------------------------------- 
-A l'endroit où se trouve le docker file !!! Ne pas oublier le point !!!
-  "docker build -t [web] . " 
+## Créer l'image
 
--------------------------------
-CREATION DU CONTENEUR
--------------------------------
+### A l'endroit où se trouve le docker file !!! Ne pas oublier le point !!! 
+    "docker build -t [web] . " 
+
+## Créer le conteneur
+
 Paramètres : 
  conteneur 80 et hôte 80 (le premier)<br>
  tenter avec volume :<br>
@@ -58,27 +55,22 @@ Paramètres :
  ( Mettre à jour le github sur le vps avec la commande "git pull origin master")<br>
  :no_entry_sign: Nommé le fichier "index" (l'extension peut être ".php" ou ".html") :no_entry_sign: <br>
 
-
-// conteneur (exemple) vitrine
-"docker run -p 80:80 -d --name vitrine -v /home/nicolas/Admin-Reseau/volume_vitrine:/var/www/html web"
-
+## Exemple avec vitrine
+    "docker run -p 80:80 -d --name vitrine -v /home/nicolas/Admin-Reseau/volume_vitrine:/var/www/html web"
 
 
--------------------------------
-COMMENTAIRES GENERAUX
--------------------------------
+## COMMENTAIRES GENERAUX
+
 Il faut aller mettre une page web SUR le conteneur DANS "www/html".
 Il faut envoyer le fichier dynamiquement en utilisant un volume ==> dossier partagé entre le conteneur et le vps.
 ( volume créé sur vps puis partage lors de la création du conteneur)
 
--------------------------------
-A TESTER
--------------------------------
+## Site vitrine
 Le site vitrine se trouve à l'adresse : vitrine.wt3.ephec-ti.be
 
--------------------------------
-Virtual Hosting
--------------------------------
+
+### Virtual Hosting
+
 Copier le fichier "000-default.conf" 
 
 (se trouvant dans le conteneur web à l'emplacement "/etc/apache2/sites-available/000-default.conf")
