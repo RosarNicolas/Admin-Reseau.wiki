@@ -61,24 +61,26 @@ apt-get install vim
 Modifier le fichier /etc/asterisk/sip.conf et modifiez la ligne :
 ;language=en -> language=fr (enlver le point-virgule)
 <br>
-modifier les utilisateurs
-Modifier le fichier /etc/asterisk/users.conf et veillez que la configuration de la rubrique général corresponde avec ce qui suit :
-[general]
-hasvoicemail = yes
-hassip = yes
-hasiax = yes
-callwaiting = yes
-threewaycalling = yes
-callwaitingcallerid = yes
-transfer = yes
-canpark = yes
-cancallforward = yes
-callreturn = yes
-callgroup = 1
-pickupgroup = 1
-nat = yes //force_rport
+# modifier les utilisateurs
+# Modifier le fichier /etc/asterisk/users.conf et veillez que la configuration de la rubrique général corresponde avec ce 
+    qui suit :
+    [general]
+    hasvoicemail = yes
+    hassip = yes
+    hasiax = yes
+    callwaiting = yes
+    threewaycalling = yes
+    callwaitingcallerid = yes
+    transfer = yes
+    canpark = yes
+    cancallforward = yes
+    callreturn = yes
+    callgroup = 1
+    pickupgroup = 1
+    nat = yes //force_rport
 
-# Voir le fichier de config suivant pour visualiser les users : 
+
+# Voir le fichier de config suivant pour visualiser les users et la config : 
 https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/config/asterisk/etc_asterisk_users.conf
 
 Explications : 
