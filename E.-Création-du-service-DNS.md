@@ -21,7 +21,7 @@
     cp /etc/bind/db.local /etc/bind/wt3.ephec-ti.be
 Copier le fichier de configuration par défaut en le renommant avec le nom de domaine voulu (p.ex.)
 
-### Modification du nouveau fichier copié
+### Modification du nouveau fichier copié : 
     $TTL 3600 ; 1 hour
     $ORIGIN wt3.ephec-ti.be.
     @       IN SOA  ns1.wt3.ephec-ti.be. he201426.wt3.ephec-ti.be. (
@@ -41,7 +41,7 @@ Copier le fichier de configuration par défaut en le renommant avec le nom de do
 
 
 ## Déclaration de zone & résolveur : 
-### Les fichiers de config se trouvent dans /srv/docker/bind/bind/etc.
+### Les fichiers de config se trouvent dans /srv/docker/bind/bind/etc : 
 
 
     named.conf.local ==> modifier pour obtenir ceci : 
@@ -56,10 +56,10 @@ Copier le fichier de configuration par défaut en le renommant avec le nom de do
     named.confd.options ==> mettre l'ip 8.8.8.8 dans forwarders en enlevant les commentaires.
 Actuellement, nous utilisons le résolveur de google
 
-### reload le bind
+### reload le bind : 
     sudo docker kill -s HUP [nom du container]
     sudo docker kill -s HUP bind
 
 
-## Voir les logs:
+### Voir les logs:
     sudo docker logs bind
