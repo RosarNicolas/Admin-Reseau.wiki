@@ -1,5 +1,5 @@
 Site web **statique** : 
-Adresse : "www.wt3.woodytoys.be"
+Adresse : "vitrine.wt3.woodytoys.be"
 - Présentation de l’entreprise et de ses produits, à destination des clients potentiels.
 
 <hr>
