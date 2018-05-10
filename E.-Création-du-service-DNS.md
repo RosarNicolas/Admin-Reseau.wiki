@@ -20,7 +20,6 @@
 # Nouvelle configuration sans interface graphique : 
 
 ## Déclaration de zone : 
-### Mettre esclave par rapport au DNS du prof?
     zone "wt3.ephec-ti.be" {
                      type master;
                      file "/data/bind/etc/zones/db.wt3.ephec-ti.be";
