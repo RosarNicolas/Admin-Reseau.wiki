@@ -33,5 +33,19 @@
 ## Présence: 
 
 ## Respect échéances:
+<p>
+Suite à certains problèmes rencontrés, nous avons accumulé un certain retard.
+Nous avons cependant réussi à rattraper celui-ci et à fournir la quasi totalité des services demandés.
+Les dernières étapes sont : 
+
+<ol>
+<li>la sécurité</li>
+<li>l'automatisation</li>
+</ol>
+
+</p>
+
 
 ## Efficacité réunions:
+Des réunions supplémentaires de notre part auraient été bienvenue mais nous nous sommes adapté.
+Dans la majorité des cas, l'avancement durant chaque réunion était suffisante.
