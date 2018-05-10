@@ -1,4 +1,3 @@
-<br>
 ## Implication:
 ### Jordan : 
 <ul>
@@ -31,9 +30,11 @@
 </ul>
 
 <br>
+
 ## Présence: 
 
 <br>
+
 ## Respect échéances:
 <p>
 Suite à certains problèmes rencontrés, nous avons accumulé un certain retard.
@@ -48,6 +49,7 @@ Les dernières étapes sont :
 </p>
 
 <br>
+
 ## Efficacité réunions:
 Des réunions supplémentaires de notre part auraient été bienvenue mais nous nous sommes adapté.
 Dans la majorité des cas, l'avancement durant chaque réunion était suffisante.
