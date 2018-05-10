@@ -77,29 +77,10 @@ callreturn = yes
 callgroup = 1
 pickupgroup = 1
 nat = yes //force_rport
-<br>
-    [6001]
-    type=friend
-    host=dynamic
-    dtmfmode=rfc2833
-    disallow=all
-    allow=ulaw
-    fullname = John DOE
-    username = jdoe
-    secret=secret
-    context = work
- <br>
-    [6002]
-    type=friend
-    host=dynamic
-    dtmfmode=rfc2833
-    disallow=all
-    allow=ulaw
-    fullname = Albert DUPONT
-    username = adupont
-    secret=secret
-    context = work
-<br>
+
+# Voir le fichier de config suivant pour visualiser les users : 
+https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/config/asterisk/etc_asterisk_users.conf
+
 Explications : 
 [6002] –> Numéro SIP
 type=friend –> type d’objet SIP, friend = utilisateur
