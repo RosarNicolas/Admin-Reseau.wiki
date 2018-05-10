@@ -17,7 +17,7 @@
 <li>[302] Employe 2</li>
 </ul>
 
-### <u>Hangar</u> /play loggins►
+### <u>Hangar</u> ► /play secret
 <ul>
 <li>[501] Ouvrier 1</li>
 <li>[502] Ouvrier 2</li>
