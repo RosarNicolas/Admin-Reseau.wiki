@@ -78,27 +78,27 @@ callgroup = 1
 pickupgroup = 1
 nat = yes //force_rport
 <br>
-[6001]
-type=friend
-host=dynamic
-dtmfmode=rfc2833
-disallow=all
-allow=ulaw
-fullname = John DOE
-username = jdoe
-secret=secret
-context = work
+    [6001]
+    type=friend
+    host=dynamic
+    dtmfmode=rfc2833
+    disallow=all
+    allow=ulaw
+    fullname = John DOE
+    username = jdoe
+    secret=secret
+    context = work
  <br>
-[6002]
-type=friend
-host=dynamic
-dtmfmode=rfc2833
-disallow=all
-allow=ulaw
-fullname = Albert DUPONT
-username = adupont
-secret=secret
-context = work
+    [6002]
+    type=friend
+    host=dynamic
+    dtmfmode=rfc2833
+    disallow=all
+    allow=ulaw
+    fullname = Albert DUPONT
+    username = adupont
+    secret=secret
+    context = work
 <br>
 Explications : 
 [6002] –> Numéro SIP
