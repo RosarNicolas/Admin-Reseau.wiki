@@ -75,7 +75,7 @@ Il faut envoyer le fichier dynamiquement en utilisant un volume ==> dossier part
 A TESTER
 -------------------------------
 Le site vitrine se trouve à l'adresse : 
-www.wt3.ephec-ti.be
+vitrine.wt3.ephec-ti.be
 
 -------------------------------
 Virtual Hosting
