@@ -1,23 +1,25 @@
 !!! créer container !!!
-sudo docker run -dti -p 80:80 --name web -v /home/loic/Admin-Reseau/volumeWeb:/var/www/html ubuntu
+sudo docker run -dti -p 80:80 --name web -v /home/nicolas/Admin-Reseau/Admin-Reseau/volumeVitrine:/var/www/html ubuntu
 !!! créer container !!!
 
 ## Comment les avons-nous créé et pourquoi ? : 
 
-<p>Création d'un conteneur pour chaque site web.
-Nous avons choisi de conserver le même Docker file pour créer chaque conteneur contenant chacun un site web.
-Par facilité, nous avons décidé d'héberger un site web sur chaque vps.
+<p>Création d'un conteneur pour les trois sites web.
+Nous avons choisi d'utiliser un Docker file pour créer un conteneur contenant les trois sites web.
+( virtual hosting : plusieurs sites web sur la même adresse ip )
 </p>
 <p>
 En plus de cela, nous avons créé un volume partagé entre notre vps et le conteneur lorsque celui-ci est créé.
-Les documents se trouvant dans le fichier partagé <br>
-"/home/[VPS_USER]/Admin-Reseau/volume_vitrine"<br>
-Exemple sur le vps517673 : <br>
-"/home/nicolas/Admin-Reseau/mon_volume"<br>
+Les documents se trouvent dans le fichier partagé <br>
+"/home/nicolas/Admin-Reseau/Admin-Reseau/volume_vitrine"<br>
+En modifiant ceux-ci, les même documents dans le container sont modifiés.
 </p>
 Pour mettre les dossiers dans ce volume, nous devons effectuer un pull depuis notre github sur lequel se trouve un dossier avec le même nom que le volume.
 </p>
-
+<p>
+Commande pour récupérer les données du github et les mettres sur le vps : 
+`sudo git pull origin master`
+</p>
 
 
 ## Créer la structure de fichier suivante                                
