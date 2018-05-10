@@ -33,6 +33,9 @@
 
 ## Présence: 
 
+Absences très minimes de Loïc pour raisons professionnelles en début de projet ce qui n'a pas empêché la réalisation de celui-ci. Son implication à été correctement gérée.
+
+Présence de Nicolas et de Jordan en tant voulu
 <br>
 
 ## Respect échéances:
@@ -51,5 +54,5 @@ Les dernières étapes sont :
 <br>
 
 ## Efficacité réunions:
-Des réunions supplémentaires de notre part auraient été bienvenue mais nous nous sommes adapté.
+Des réunions supplémentaires de notre part auraient été les bienvenues mais nous nous sommes adaptés.
 Dans la majorité des cas, l'avancement durant chaque réunion était suffisante.
