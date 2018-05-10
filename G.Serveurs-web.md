@@ -20,9 +20,9 @@ Pour mettre les dossiers dans ce volume, nous devons effectuer un pull depuis no
 
 
 -------------------------------
-Créer la structure de fichier suivante :
- ./Dockerfile                                                
- ./apache-config.conf                                        
+### Créer la structure de fichier suivante :
+###  ./Dockerfile                                                
+###  ./apache-config.conf                                        
 -------------------------------
 
 
