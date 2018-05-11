@@ -38,7 +38,7 @@
     PasswordAuthentication = no  (enlever co par mdp pour tout le monde)
 
 Sauver le fichier <br>
-Une fois ceci fait, rendez vous dans le directory/etc/ssh et effectuez la commande
+Une fois ceci fait, rendez vous dans le directory /etc/ssh et effectuez la commande
 `sshd restart`
 
 Explications : <br>
