@@ -51,7 +51,7 @@ Paramètres :
 <br>
 
 ## Commande : 
-    "docker run -p 80:80 -d --name webs -v /home/nicolas/Admin-Reseau/Admin-Reseau/volume_vitrine:/var/www/html web"
+    "docker run -p 80:80 -r 443:443 -d --name webs -v /home/nicolas/Admin-Reseau/Admin-Reseau/volume_vitrine:/var/www/html web"
 
 <br>
 
