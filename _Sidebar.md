@@ -8,7 +8,7 @@
 + [DB MySQL](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Cr%C3%A9ation-d'une-base-de-donn%C3%A9es-et-connexion)
 + [Web Server](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Serveurs-web)
 + [VoIP Asterisk](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/VoIP-avec-Asterisk)<br>
-3.1. [DialPlan](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/H.1-Annuaire-de-l'entreprise)
+i. [DialPlan](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/H.1-Annuaire-de-l'entreprise)
 + [Mail Server](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Service-emailing)<br>
 ### 4.[Troubleshooting](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Troubleshooting)<br>
 ### 5.[Charter of collaboration](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Charte-de-collaboration)<br>
