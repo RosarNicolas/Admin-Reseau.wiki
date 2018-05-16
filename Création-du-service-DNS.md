@@ -96,6 +96,6 @@ https://b2b.wt3.ephec-ti.be/ <br>
 
 2. Envoyer un mail avec une adresse "@wt3.ephec-ti.be"
 
-<u>Ou encore en vérifiant les logs:<u>
-Voir troubleshooting <br>
+<u>Ou encore en vérifiant les logs:</u> <br>
+1. Voir troubleshooting <br>
 https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/J.-Troubleshooting
