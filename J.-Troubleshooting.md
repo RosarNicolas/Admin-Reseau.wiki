@@ -1,11 +1,6 @@
 ## DNS
-
-
-
-
-## BIND
-### ...sur le VPS
-    sudo docker logs mail
+### ...Dans le vps
+    sudo docker logs bind
 
 ## WEB
 ### ...dans le container
