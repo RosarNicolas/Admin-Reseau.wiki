@@ -14,6 +14,7 @@ L'entreprise WoodyToys est une entreprise qui fabrique des jouets en bois de man
      * Start Of Authority (SOA) : Permettre l'accès depuis l'extérieur
 
 ## Topologie du réseau
+### Schéma logique
+![logique](https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/pics/logique.png?raw=true)
 ### Schéma physique
-[physique](https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/pics/logique.png?raw=true)
-### Schéma logique  
+![physique](https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/pics/physique.png?raw=true)
