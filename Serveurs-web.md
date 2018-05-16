@@ -69,6 +69,8 @@ Ex:
 - intranet.conf
 - b2b.conf
 
+<br>
+
 ## Vérification du fonctionnement : 
 <u>Accéder aux sites web aux adresses suivants</u><br>
 https://vitrine.wt3.ephec-ti.be/ <br>
