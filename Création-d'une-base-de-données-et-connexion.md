@@ -4,7 +4,7 @@
     docker pull mysql/mysql-server:latest
 
 ### Déployer le container : 
-    docker run --name=mysql101 -d -p 3306:3306 mysql/mysql-server:latest
+    docker run --name=mysql101 -d --restart on-failure:5 mysql/mysql-server:latest
 
 ### Vérifier que le container tourne bien :
     docker ps 
