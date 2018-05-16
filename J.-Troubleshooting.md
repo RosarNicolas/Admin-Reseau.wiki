@@ -1,6 +1,6 @@
 ## DNS
 ### ...Dans le vps
-    sudo docker logs bind
+    sudo docker --tail=10 logs bind
 
 ## WEB
 ### ...dans le container
