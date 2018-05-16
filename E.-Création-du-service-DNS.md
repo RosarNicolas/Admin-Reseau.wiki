@@ -92,4 +92,4 @@ https://b2b.wt3.ephec-ti.be/ <br>
 
 <u>Ou encore en vérifiant les logs:<u>
 Voir troubleshooting <br>
-
+https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/J.-Troubleshooting
