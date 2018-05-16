@@ -95,7 +95,6 @@ https://intranet.wt3.ephec-ti.be/ <br>
 https://b2b.wt3.ephec-ti.be/ <br>
 
 2. Envoyer un mail avec une adresse "@wt3.ephec-ti.be"
-3. 
 
 <u>Ou encore en vérifiant les logs:<u>
 Voir troubleshooting <br>
