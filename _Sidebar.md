@@ -1,4 +1,5 @@
-1.Configurations des différents services
-+ [Configuration du VPS](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Configuration-du-VPS)
-+ [<SecondPageName>](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/<SecondPageName>)
+1.[Home](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Home)
+2.Services configuration
++ [VPS Configuration](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Configuration-du-VPS)
++ [Sudoers file](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Ajouter-un-utilisateur-au-fichier-des-sudoers)
 + [<ThirdPageName>](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/<ThirdPageName>)
