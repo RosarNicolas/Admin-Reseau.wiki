@@ -86,10 +86,10 @@ Actuellement, nous utilisons le résolveur de google
 Il existe de nombreux moyens de vérifier le fonctionnement du service DNS entre autre : 
 
 <u>Avec des outils web (gratuit):<u>
-1. **https://mxtoolbox.com**. Ce site effectue une batterie de test pour vérifier l'état du DNS ( les différents record sont tester et un feedback est proposé en cas de problème détecté).
+1. **https://mxtoolbox.com**.<br> Ce site effectue une batterie de test pour vérifier l'état du DNS ( les différents record sont tester et un feedback est proposé en cas de problème détecté).
 
 <u>Ou bien par des test des services utilisant le DNS :<u>
-1. Accéder aux sites web
+1. Accéder aux sites web <br>
 https://vitrine.wt3.ephec-ti.be/ <br>
 https://intranet.wt3.ephec-ti.be/ <br>
 https://b2b.wt3.ephec-ti.be/ <br>
