@@ -77,3 +77,9 @@ Actuellement, nous utilisons le résolveur de google
 
 ### Voir les logs:
     sudo docker logs bind
+
+## Vérification du fonctionnement : 
+Il existe de nombreux moyens de vérifier le fonctionnement du service DNS entre autre : 
+Avec des outils web (gratuit):
+1. **https://mxtoolbox.com**. Ce site effectue une batterie de test pour vérifier l'état du DNS (
+
