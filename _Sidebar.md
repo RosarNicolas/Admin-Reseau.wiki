@@ -1,4 +1,4 @@
-1.[Home](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Avancement)<br>
+## 1.[Home](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Avancement)<br>
 2.Services configuration
 + [VPS Configuration](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Configuration-du-VPS)
 + [Sudoers file](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Ajouter-un-utilisateur-au-fichier-des-sudoers)
@@ -6,8 +6,8 @@
 + [DNS](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Cr%C3%A9ation-du-service-DNS)
 + [DB MySQL](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Cr%C3%A9ation-d'une-base-de-donn%C3%A9es-et-connexion)
 + [Web Server](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Serveurs-web)
-+ [VoIP Asterisk](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/VoIP-avec-Asterisk)
-+ [DialPlan](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/H.1-Annuaire-de-l'entreprise)
++ [VoIP Asterisk](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/VoIP-avec-Asterisk)<br>
+i. [DialPlan](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/H.1-Annuaire-de-l'entreprise)
 + [Mail Server](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Service-emailing)<br>
 3.[Troubleshooting](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Troubleshooting)<br>
 4.[Charter of collaboration](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Charte-de-collaboration)<br>
