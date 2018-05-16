@@ -1,6 +1,6 @@
 ## Install Ubuntu docker container and configure it like it follows : 
 
-    sudo docker container run -ti -d --name=phone -p 5060:5060/tcp -p 5060:5060/udp ubuntu
+    sudo docker container run -ti -d --name=phone --restart on-failure:5 -p 5060:5060/tcp -p 5060:5060/udp ubuntu
 Expose it on port 5060 on TCP and 5060 on UDP
 
 ## Have an up-to-date distribution 
