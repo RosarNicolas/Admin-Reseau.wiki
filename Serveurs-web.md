@@ -70,7 +70,7 @@ Ex:
 - b2b.conf
 
 ## Vérification du fonctionnement : 
-1. Accéder aux sites web aux adresses suivants
+1. Accéder aux sites web aux adresses suivants<br>
 https://vitrine.wt3.ephec-ti.be/ <br>
 https://intranet.wt3.ephec-ti.be/ <br>
 https://b2b.wt3.ephec-ti.be/ <br>
