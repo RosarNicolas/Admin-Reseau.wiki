@@ -42,7 +42,7 @@ web étant le nom que nous avons donné à l'image ainsi créée.
 
 Paramètres : 
  Le conteneur expose son port 80 tout comme l'hôte 80 (le premier de 80:xx)<br>
- `docker run -p 80:80 -d --name [conteneur name] -v /home/nicolas/Admin-Reseau/Admin-Reseau/volume_vitrine:/var/www/html [image name]`<br>
+ `docker run -p 80:80 -d --name [conteneur name] --restart on-failure:5 -v /home/nicolas/Admin-Reseau/Admin-Reseau/volume_vitrine:/var/www/html [image name]`<br>
  Place du volume dans le conteneur web ==> "/var/www/html"<br>
  Copier les fichiers nécessaires (.html, css ...) dans le volume partagé sur le github <br>
  ( Mettre à jour le github sur le vps avec la commande "git pull origin master")<br>
