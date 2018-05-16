@@ -50,3 +50,15 @@ this command show logs and verify that is good . <br>
 ## Finally
     sudo docker-compose -up mail
 
+<br>
+
+## Vérification du fonctionnement : 
+<u>Envoie d'un email avec une adresse "@wt3.ephec-ti.be"</u><br>
+Vous pouvez vérifier le fonctionnement avec le compte mail : <br>
+Pseudo : "conctact@wt3.ephec-ti.be"
+Mot de passe : (demander le mot de passe si nécessaire)
+
+<u>Vérifier les logs:<u>
+Voir troubleshooting <br>
+https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/J.-Troubleshooting
+
