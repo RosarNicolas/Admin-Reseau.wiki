@@ -15,4 +15,5 @@ L'entreprise WoodyToys est une entreprise qui fabrique des jouets en bois de man
 
 ## Topologie du réseau
 ### Schéma physique
+[physique](https://github.com/RosarNicolas2TL1/Admin-Reseau/blob/master/pics/logique.png?raw=true)
 ### Schéma logique  
