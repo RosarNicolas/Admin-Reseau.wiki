@@ -7,7 +7,7 @@ L'entreprise WoodyToys est une entreprise qui fabrique des jouets en bois de man
 * Mettre en fonction un serveur web avec 3 sub-divisions : 
      * Un site de vente b2b disponible à l'adresse suivante b2b.wt3.ephec-ti.be
      * Un site vitrine disponible à l'adresse suivante vitrine.wt3.ephec-ti.be
-     * Un intranet accessible uniquement depuis le réseau interne de l'entreprise, disponible à l'adresse suivante intranet.ephec-ti.be
+     * Un intranet accessible uniquement depuis le réseau interne de l'entreprise, disponible à l'adresse suivante intranet.wt3.ephec-ti.be
 
 * Mettre en fonction un serveur DNS : 
      * Résolveur DNS : Permettre l'accès uniquement au réseau interne
