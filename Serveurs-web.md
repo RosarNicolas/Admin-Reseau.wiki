@@ -75,6 +75,6 @@ https://vitrine.wt3.ephec-ti.be/ <br>
 https://intranet.wt3.ephec-ti.be/ <br>
 https://b2b.wt3.ephec-ti.be/ <br>
 
-<u>Ou encore en vérifiant les logs:<u>
+2. Vérifier les logs:<u>
 Voir troubleshooting <br>
 https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/J.-Troubleshooting
