@@ -52,6 +52,10 @@ Copier le fichier de configuration par défaut en le renommant avec le nom de do
     _dmarc          IN      TXT     ("v=DMARC1;p=none;sp=reject;pct=20;" 
             "adkim=r;aspf=r")
 
+    _sip._udp		SRV	0	0	5060	sip
+    _sip._tcp		SRV 	0	0	5060	sip
+    sip			IN	A	54.37.65.113
+
 
 
 ## Déclaration de zone & résolveur : 
