@@ -7,6 +7,7 @@
       --publish=54.37.65.113:53:53/udp \
       --volume=/srv/docker/bind:/data \
       --env='WEBMIN_ENABLED=false' \
+      --restart on-failure:5 \
       sameersbn/bind:latest
 ### Légende :
     --name        = nom du conteneur = bind
