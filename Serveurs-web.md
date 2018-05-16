@@ -71,6 +71,10 @@ Ex:
 
 <br>
 
+### Restriction de l'accès au site intranet
+Grâce aux paramètres du virtual hosting, nous avons pû n'autoriser l'accès au site web intranet qu'à certaines IP.
+
+
 ## Vérification du fonctionnement : 
 <u>Accéder aux sites web aux adresses suivants</u><br>
 https://vitrine.wt3.ephec-ti.be/ <br>
