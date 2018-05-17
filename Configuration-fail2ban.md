@@ -18,6 +18,28 @@ Ajout en changeant en "true" pour protéger d'autres services
 
 <br>
 
+### Essai d'ajout de fail2ban en liason avec asterisk
+<p>Le but étant de protéger le service voip contre son utilisation par des personnes externes.
+Ajouter les lignes suivantes au fichier jail.local :</p>
+
+    [asterisk-iptables]
+    enabled = true
+    filter = asterisk
+    action = iptables-allports[name=ASTERISK, protocol=all]
+
+    logpath = /var/log/asterisk/messages
+    maxretry = 5
+    bantime = 3600
+    findtime = 120
+
+<br>
+<u>Possibilité de bannir un IP manuellement : </u><br>
+sudo fail2ban-client set asterisk-iptables banip 95.211.190.12
+
+
+
+<br>
+
 
 ### Il est nécessaire de restart le service
     sudo /etc/init.d/fail2ban restart
