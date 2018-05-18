@@ -158,7 +158,8 @@ Nous allons maintenant faire en sorte que les clients puissent accéder à leur 
             writable = yes
             directory mask = 0770
             create mask = 0770
-
+    
+    exit
     sudo docker stop samba   
     sudo docker start samba
     NO RESTART
