@@ -85,7 +85,7 @@ Nous allons maintenant faire en sorte que les clients puissent accéder à leur 
 	    path = /home
 	    comment = Home Directories
 	    browsable = yes
-    	    read only = no
+            read only = no
 	    create mask = 0700
 	    directory mask = 0700
 
