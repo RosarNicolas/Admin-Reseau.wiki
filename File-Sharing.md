@@ -8,53 +8,53 @@ Source : https://openclassrooms.com/courses/mettre-en-place-un-serveur-samba
     sudo docker exec -ti samba bash
 
 ## Création des clients
-Pour que les clients puissent se connecter au serveur, avant il va falloir créer leurs comptes d'utilisateur. Sous Linux, vous pouvez même créer des groupes d'utilisateurs. Dans notre exemple, nous allons imaginer une famille avec les parents et leurs deux enfants. Il y aura donc le groupe Parents et le groupe Enfants.
-
-Chaque client aura accès à trois dossiers :
-* Son dossier personnel
-* Le dossier du groupe (ici Parents ou Enfants)
-* Un dossier commun à tous les groupes
+Pour que les employés puissent se connecter au serveur, avant il va falloir créer leurs comptes d'utilisateur. Sous Linux, vous pouvez même créer des groupes d'utilisateurs. 
 
 ### Créons les groupes 
-    groupadd Parents
-    groupadd Enfants
+    groupadd Employes
+    groupadd Direction
+    groupadd Secretariat
 
 ### Maintenant, créons les utilisateurs avec la commande
-    useradd -m -g Enfants enfant1
-    useradd -m -g Enfants enfant2
-    useradd -m -g Parents parent1
-    useradd -m -g Parents parent2
+    useradd -m -g Employes carole
+    useradd -m -g Employes jean
+    useradd -m -g Direction directeur
+    useradd -m -g Secretariat secretaire
 
 ### Nous allons ensuite lier ces utilisateurs à Samba via la commande 
-    smbpasswd -a enfant1
-    smbpasswd -a enfant2
-    smbpasswd -a parent1
-    smbpasswd -a parent2
+    smbpasswd -a carole
+    smbpasswd -a jean
+    smbpasswd -a directeur
+    smbpasswd -a secretaire
 
 ### Maintenant créons les différents dossiers avec la commande 
-    mkdir /home/Enfants
-    mkdir /home/Parents
+    mkdir /home/Employes
+    mkdir /home/Direction
+    mkdir /home/Secretariat
     mkdir /home/Commun
 
-Le dossier Enfants sera accessible uniquement par le groupe éponyme, de même pour le dossier Parents. Le dossier Commun sera lui accessible par tous le monde.
+Le dossier Employes sera accessible uniquement par le groupe éponyme, de même pour le dossier Direction et Secretariat. Le dossier Commun sera lui accessible par tous le monde.
 
 Pour rendre le dossier Commun accessible à tout le monde, il faut taper la commande :
 
     chmod 777 /home/Commun
 
-Le répertoire Parents sera réservé au groupe Parents. Nous devons donc attribuer ce répertoire au groupe Parents et leur donner les droits
+Le répertoire Employes sera réservé au groupe Employes. Nous devons donc attribuer ce répertoire au groupe Employes et leur donner les droits
 
-    chown -R root:Enfants /home/Enfants
-    chmod -R 770 /home/Enfants
+    chown -R root:Employes /home/Employes
+    chmod -R 770 /home/Employes
 
-La première commande attribue le répertoire Parents à l'utilisateur root (vous pouvez l'attribuer à un autre utilisateur, de préférence un qui appartienne au groupe Parents) et au groupe Parents.
+La première commande attribue le répertoire Employes à l'utilisateur root (vous pouvez l'attribuer à un autre utilisateur, de préférence un qui appartienne au groupe Parents) et au groupe Employes.
 
-La deuxième commande donne tous les droits sur le répertoire Parents au propriétaire (c'est à dire root) et au groupe propriétaire, c'est à dire Parents.
+La deuxième commande donne tous les droits sur le répertoire Direction au propriétaire (c'est à dire root) et au groupe propriétaire, c'est à dire Direction.
 
-Nous faisons de même avec le répertoire Enfants :
+Nous faisons de même avec le répertoire Direction et Secrétariat:
 
-    chown -R root:Enfants /home/Enfants
-    chmod -R 770 /home/Enfants
+    chown -R root:Direction /home/Direction
+    chmod -R 770 /home/Direction
+    chown -R root:Secretariat /home/Secretariat
+    chmod -R 770 /home/Secretariat
+
 
 Voilà, notre serveur est installé et les comptes des clients sont créés. Il ne reste plus qu'à configurer le serveur.
 
@@ -99,46 +99,65 @@ Nous allons maintenant faire en sorte que les clients puissent accéder à leur 
 	    create mask = 0700
 	    directory mask = 077
 
-    [Parents]
-	    path = /home/Parents
-	    comment = repertoire accessible uniquement pour le groupe parents
-	    valid users = @Parents
+    [Direction]
+	    path = /home/Direction
+	    comment = repertoire accessible uniquement pour le groupe Direction
+	    valid users = @Direction
 	    browsable = yes
 	    read only = no
 	    writable = yes
 	    directory mask = 0770
 	    create mask = 0770
 
-    [Enfants]
-	    path = /home/Enfants
-	    comment = repertoire accessible uniquement pour le groupe enfants
-	    valid users = @Enfants
+    [Employes]
+	    path = /home/Employes
+	    comment = repertoire accessible uniquement pour le groupe Employes
+	    valid users = @Employes
 	    browsable = yes
 	    read only = no
 	    writable = yes
 	    directory mask = 0770
 	    create mask = 0770
 
-    [enfant1]
-	    path = /home/enfant1
-	    comment = repertoire accessile uniquement pas l'enfant1
-	    valid users = enfant1
+    [carole]
+	    path = /home/carole
+	    comment = repertoire accessile uniquement pas Carole
+	    valid users = carole
 	    browsable = yes
             read only = no
             writable = yes
             directory mask = 0770
             create mask = 0770
 
-    [enfant2]
-            path = /home/enfant2
-            comment = repertoire accessile uniquement par l'enfant2
-            valid users = enfant2
+    [jean]
+            path = /home/jean
+            comment = repertoire accessile uniquement par Jean
+            valid users = jean
             browsable = yes
             read only = no
             writable = yes
             directory mask = 0770
             create mask = 0770
 
+    [directeur]
+            path = /home/directeur
+            comment = repertoire accessile uniquement par le directeur
+            valid users = directeur
+            browsable = yes
+            read only = no
+            writable = yes
+            directory mask = 0770
+            create mask = 0770
+
+    [secretaire]
+            path = /home/secretaire
+            comment = repertoire accessile uniquement par la secretaire
+            valid users = secretaire
+            browsable = yes
+            read only = no
+            writable = yes
+            directory mask = 0770
+            create mask = 0770
 
     sudo docker stop samba   
     sudo docker start samba
@@ -147,22 +166,23 @@ Nous allons maintenant faire en sorte que les clients puissent accéder à leur 
 ### Monter le volume
     sudo apt install cifs-utils 
 ### Créer le fichier avec lequel on va faire le partage
-    mkdir enfant1 (par exemple)
+    mkdir carole(par exemple)
 ### Monter le volume
-    sudo mount -t cifs //172.17.0.4/Enfants /home/loic/enfant1 -o "user=enfant1"
+    sudo mount -t cifs //172.17.0.4/Employes/home/loic/carole -o "user=carole"
 
     su root 
     [VPS password]
 
-    cd enfant1
-    vi testEnfant
+    cd carole
+    vi testCarole
+
 écrire quelque chose dedans
 
 sortir du root et rentrer dans le container
 
-aller dans /home/Enfants/
+aller dans /home/Employes/
 
-    cat testEnfant
+    cat testCarole
 
 🎆🎇🎆 Le texte apparaît 🎆🎇🎆
 
