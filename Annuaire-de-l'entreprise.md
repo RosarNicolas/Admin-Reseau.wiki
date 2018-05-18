@@ -17,14 +17,29 @@
 <li>📞[302] Employe 2</li>
 </ul>
 
-### <u>Hangar</u> 🚧
+### <u>Commercial</u> 💸
 <ul>
-<li>📞[501] Ouvrier 1</li>
-<li>📞[502] Ouvrier 2</li>
+<li>📞[401] Commercial 1</li>
+<li>📞[402] Commercial 2</li>
+</ul>
+
+### <u>Hangar</u> 🏬
+<ul>
+<li>📞[501] Ouvriers </li>
+</ul>
+
+### <u>Compta</u> 💰
+<ul>
+<li>📞💠[601][602] Compta </li>
 </ul>
 
 ### <u>Atelier</u> ⚠️
 <ul>
 <li>📞[701] Magasinier 1</li>
 <li>📞[702] Magasinier 2</li>
+</ul>
+
+### <u>External calls</u>
+<ul>
+<li>📞👱 [contact] -> 📞💁[205] Secrétaire</li>
 </ul>
