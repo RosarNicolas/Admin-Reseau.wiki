@@ -144,7 +144,7 @@ Nous allons maintenant faire en sorte que les clients puissent accéder à leur 
     sudo docker start samba
     NO RESTART
 
-### Monter le volule
+### Monter le volume
     sudo apt install cifs-utils 
 ### Créer le fichier avec lequel on va faire le partage
     mkdir enfant1 (par exemple)
