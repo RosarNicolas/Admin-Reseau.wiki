@@ -115,3 +115,11 @@ On peut récupérer le mot de passe du root avec :
     use DB_NAME
 
 **S'amuser avec les requêtes ...** 😎 
+
+<br>
+
+## MODIFICATION IMPORTANTE :
+Il est nécessaire d'aller dans le conteneur base de données pour modifier le fichier de config "/etc/my.cnf"<br>
+La ligne "default-authentication-plugin=mysql_native_password" doit être décommentée.
+
+
