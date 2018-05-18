@@ -10,7 +10,7 @@
 + [VoIP Asterisk](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/VoIP-avec-Asterisk)<br>
 i. [DialPlan](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Annuaire-de-l'entreprise)
 + [Mail Server](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Service-emailing)<br>
-+ [File Sharing](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Service-emailing)<br>)<br>
++ [File Sharing](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/File-Sharing)<br>
 ### 4.[Troubleshooting](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Troubleshooting)<br>
 ### 5.[Charter of collaboration](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Charte-de-collaboration)<br>
 ### 6.[WoodyToys Company](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Entreprise-WoodyToys-(WT))<br>
