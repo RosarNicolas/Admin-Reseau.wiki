@@ -129,3 +129,12 @@ Our users can't call each other yet
 
 Now you can download X-LITE and configure it <br>
 http://denisrosenkranz.com/tuto-installer-et-configurer-asterisk-sous-debian-6-et-ubuntu/
+
+## Troubleshooting
+### ...dans le container asterisk
+    cat /var/log/asterisk/messages<br> -> affiche les logs du container<br>
+    cat /var/log/Asterisk/cdr-csv/Master.csv -> affiche la liste des appels<br>
+### ...dans la console asterisk
+Accéder à la console Asterisk avec la commande : asterisk -vvvvc
+Au plus le nombre de 'v' est important dans la commande précédente, au plus les logs seront verbeux.
+Lire les logs qui s'y présentent
