@@ -97,7 +97,7 @@ Nous allons maintenant faire en sorte que les clients puissent accéder à leur 
 	    writable = yes
 	    valid users = parent1, parent2, enfant1, enfant2
 	    create mask = 0700
-	    directory mask = 077
+	    directory mask = 0770
 
     [Direction]
 	    path = /home/Direction
