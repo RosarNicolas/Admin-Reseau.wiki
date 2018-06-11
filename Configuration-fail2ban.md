@@ -46,3 +46,8 @@ sudo fail2ban-client set asterisk-iptables banip 95.211.190.12
     sudo /etc/init.d/fail2ban status
 <br>
 <br>
+
+## Troubleshooting
+### ...sur le VPS
+    cat /var/log/fail2ban.log<br>
+    cat /var/log/fail2ban.log.1<br>
