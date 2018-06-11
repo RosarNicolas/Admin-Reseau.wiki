@@ -9,7 +9,6 @@
 i. [DialPlan](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Annuaire-de-l'entreprise)
 + [Mail Server](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Service-emailing)<br>
 + [File Sharing](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/File-Sharing)<br>
-### 4.[Troubleshooting](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Troubleshooting)<br>
-### 5.[Charter of collaboration](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Charte-de-collaboration)<br>
-### 6.[WoodyToys Company](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Entreprise-WoodyToys-(WT))<br>
-### 7.[Website](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Sites-web-%C3%A0-faire)<br>
+### 4.[Charter of collaboration](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Charte-de-collaboration)<br>
+### 5.[WoodyToys Company](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Entreprise-WoodyToys-(WT))<br>
+### 6.[Website](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Sites-web-%C3%A0-faire)<br>
