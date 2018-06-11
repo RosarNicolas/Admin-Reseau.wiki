@@ -58,7 +58,3 @@ Vous pouvez vérifier le fonctionnement avec le compte mail : <br>
 Pseudo : "conctact@wt3.ephec-ti.be" <br>
 Mot de passe : (demander le mot de passe si nécessaire) <br>
 
-<u>Vérifier les logs :</u> <br>
-Voir troubleshooting <br>
-https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/J.-Troubleshooting
-
