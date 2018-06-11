@@ -76,6 +76,14 @@ Grâce aux paramètres du virtual hosting, nous avons pû n'autoriser l'accès a
 
 <br>
 
+### Interdire l'accès au serveur via IP
+    Pour cela, il faut modifier le fichier de configuration 000-default.conf et y ajouter ces lignes : 
+    ServerAdmin me@domain.com
+    RewriteEngine on
+    RewriteRule ^/(.*)$ https://vitrine.wt3.ephec-ti.be/$1 [R]
+
+<br>
+
 ## Vérification du fonctionnement : 
 <u>Accéder aux sites web aux adresses suivants</u><br>
 https://vitrine.wt3.ephec-ti.be/ <br>
