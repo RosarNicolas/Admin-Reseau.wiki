@@ -169,7 +169,7 @@ Nous allons maintenant faire en sorte que les clients puissent accéder à leur 
 ### Créer le fichier avec lequel on va faire le partage
     mkdir carole(par exemple)
 ### Monter le volume
-    sudo mount -t cifs //172.17.0.4/Employes/home/loic/carole -o "user=carole"
+    sudo mount -t cifs //172.17.0.4/Employes /home/loic/carole -o "user=carole"
 
     su root 
     [VPS password]
