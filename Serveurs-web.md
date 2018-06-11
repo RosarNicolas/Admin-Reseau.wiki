@@ -83,5 +83,9 @@ https://intranet.wt3.ephec-ti.be/ <br>
 https://b2b.wt3.ephec-ti.be/ <br>
 
 <u>Vérifier les logs:</u><br>
-Voir troubleshooting <br>
-https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/J.-Troubleshooting
+### sur le VPS
+    sudo docker logs mail
+### dans le container mail
+    cat /var/log/mail/mail.log<br>
+cat /var/log/mail/mail.warn -> tentative d'utilisation du service par des personnes mal intentionnées<br>
+cat /var/log/mail.clamav.log -> vérification du statut de la base de données du container mail<br>
