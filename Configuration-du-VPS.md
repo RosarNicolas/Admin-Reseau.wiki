@@ -7,7 +7,7 @@
     ls
 
 ### Se connecter au vps en root
-    ssh root@vps517673.ovh.net
+    ssh root@vpsXXXXXX.ovh.net
 
 ### Ajouter un user 
     adduser userName
@@ -15,7 +15,7 @@
 
 ### Sortir du vps et envoyer la clé publique au compte userName sur le vps
     exit
-    ssh-copy-id nicolas@vps517673.ovh.net
+    ssh-copy-id nicolas@vpsXXXXXX.ovh.net
     mdp de userName sur vps
 
 ➡️ La clé publique sera transférée dans un fichier appelé « authorized_keys »
@@ -25,7 +25,7 @@
     [motDePasse]
 
 ### Sortir du vps et ajouter la clé publique de vvandens au compte distant vvandens
-    scp vvandens.pub vvandens@vps517673.ovh.net:/home/vvandens
+    scp vvandens.pub vvandens@vpsXXXXXX.ovh.net:/home/vvandens
 
 ### Revenir dans le vps et créer un fichier « authorized_keys »
 
