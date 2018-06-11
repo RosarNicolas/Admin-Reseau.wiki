@@ -35,8 +35,8 @@
 
 Increase the date in _serial_ and paste the content of the mail.txt file at the end of this file
 ### Then add those lines : 
-    _dmarc		IN		TXT	("v=DMARC1"
-	     "adkim=r")
+    _dmarc          IN      TXT     ("v=DMARC1;p=none;sp=reject;pct=20;" 
+        "adkim=r;aspf=r")
 
 ### Save and quit
 
