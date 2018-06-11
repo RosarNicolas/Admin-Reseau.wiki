@@ -86,6 +86,6 @@ https://b2b.wt3.ephec-ti.be/ <br>
 ### sur le VPS
     sudo docker logs mail
 ### dans le container mail
-    cat /var/log/mail/mail.log<br>
-cat /var/log/mail/mail.warn -> tentative d'utilisation du service par des personnes mal intentionnées<br>
-cat /var/log/mail.clamav.log -> vérification du statut de la base de données du container mail<br>
+    cat /var/log/mail/mail.log
+    cat /var/log/mail/mail.warn -> tentative d'utilisation du service par des personnes mal intentionnées<br> 
+    cat /var/log/mail.clamav.log -> vérification du statut de la base de données du container mail<br>
