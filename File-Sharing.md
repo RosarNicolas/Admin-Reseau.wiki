@@ -188,6 +188,22 @@ aller dans /home/Employes/
 🎆🎇🎆 Le texte apparaît 🎆🎇🎆
 
 
+## Troubleshooting
+[Info troubleshooting Samba](https://www.samba.org/samba/docs/using_samba/ch12.html)<br>
+Une bonne méthode à avoir pour résoudre un problème dans Samba est la suivante :
+### Vérifier les logs Samba
+    smbd -l /var/log/samba 
+    nmbd -l /var/log/samba
 
+Les logs sont placés par défaut dans /usr/local/samba/smbd.log et /usr/local/samba/var/nmd.log Les Logs levels indiquent la gravité du log sur une échelle de 0 à 10. Au niveau 0, rien n'est fait.
 
+### Utilitaire de test Samba
+Un set de tests rigoureux qui essayent les parties principales de Samba. Ces informations se trouvent dans le répertoire /docs/textdocs de la distribution Samba.
+
+### Utilitaire Centos
+### Utilitaire Centos
+### Arbre de défaillance (Fault Tree)
+### Documentation & FAQs
+### Groupe de discussion Samba
+ 
 
