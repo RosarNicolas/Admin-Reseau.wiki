@@ -46,3 +46,7 @@ PermitRootLogin = no ; Evite la connexion au root en ssh <br>
 PasswordAuthentication = no ; Interdit la connexion par mot de passe => uniquement avec les clés publiques/privées <br>
 
 Finalement, tapez cette commande `service sshd reload`.
+
+## Maintenant vous pouvez configurer les services suivants : 
+[Sudoers file](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Ajouter-un-utilisateur-au-fichier-des-sudoers)<br>
+[Fail2Ban](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Configuration-fail2ban)
