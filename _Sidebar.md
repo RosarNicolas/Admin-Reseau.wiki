@@ -2,8 +2,6 @@
 ### 2.[Avancement](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Avancement)<br>
 ### 3.Services configuration
 + [VPS Configuration](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Configuration-du-VPS)
-+ [Sudoers file](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Ajouter-un-utilisateur-au-fichier-des-sudoers)
-+ [Fail2Ban](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Configuration-fail2ban)
 + [DNS](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Cr%C3%A9ation-du-service-DNS)
 + [DB MySQL](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Cr%C3%A9ation-d'une-base-de-donn%C3%A9es-et-connexion)
 + [Web Server](https://github.com/RosarNicolas2TL1/Admin-Reseau/wiki/Serveurs-web)
