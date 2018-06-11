@@ -42,4 +42,3 @@ Un set de tests rigoureux qui essayent les parties principales de Samba. Ces inf
 ### Arbre de défaillance (Fault Tree)
 ### Documentation & FAQs
 ### Groupe de discussion Samba
-### Archives de la liste de diffusion consultable
