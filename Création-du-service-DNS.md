@@ -72,8 +72,11 @@ Copier le fichier de configuration par défaut en le renommant avec le nom de do
         };
 
 ### Résolveur
-    named.confd.options ==> mettre l'ip 8.8.8.8 dans forwarders en enlevant les commentaires.
-Actuellement, nous utilisons le résolveur de google
+    named.confd.options ==> ajouter
+         allow-recursion{
+                127.0.0.1;
+         };
+ 
 
 ### reload le bind : 
     sudo docker kill -s HUP [nom du container]
