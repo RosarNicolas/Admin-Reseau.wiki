@@ -20,7 +20,11 @@
 - Schéma logique................................................................................👍
 - Shcéma physique.............................................................................👍
 - Tous les services suivants ont été configurés ................... 👍 <br>
-
+1. DNS
+2. Web
+3. mail
+4. VoIp
+5. file sharing
 - Maintenir wiki à jour ♻️ 
 
 ### Légende : 
